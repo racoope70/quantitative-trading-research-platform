@@ -33,8 +33,73 @@
 | A0012 source-donor discovery | Discovery evidence ZIP SHA-256 `fb972a0c3e70e3bc5bf4bd91aabec0e987fd96e256d5e60c800c885c0479d3bd` | `CONSOLIDATED_SOURCE_DONOR_DISCOVERY_REPORT.md` and its receipts record historical donor provenance and search scope; do not restart discovery solely to rebuild this index. |
 | A0012 independent-case NONPRODUCTION compatibility | Accepted 67-file revision SHA-256 `7579e64784ec89610f48189c3bcd500f6655df3f27bfb3c7bc37f95f4f350f09` | 9/9 focused synthetic interface groups PASS; no installed REAL case, provider invocation or scientific acceptance. Earlier 66-file D1–D4 source qualified 11/11 within its scope. |
 | A0012 targeted R/C/P compatibility | Corrected 67-file revision SHA-256 `e16d6740fc3ea7f00e57f8bced78eedd3f940ee5e1d30a4421812521caece6e2`; accepted evidence ZIP SHA-256 `5dce2858e95c4af8959c49c0907c52c6a3ca9f937974a1f8f3425b97e942ff9d` | 7/7 focused NONPRODUCTION PASS; R/C/P mapping only. Eight accepted parent source timestamps changed despite byte-identical rewrites; Owner acknowledged the bounded metadata exception. |
-| A0012 accountable designation instruments | Accepted nonapplied six-member decision ZIP SHA-256 `a71f6377307ec80e2bf4d01ecf6693191c4e1ae05628a42e9fc63acb3bb3dfbe` | Designation decisions A–D are prepared, but authoritative allocation, P4/custody, state and installable REAL release remain unassigned; private evidence is not published here. |
+| A0012 accountable designation instruments | Accepted nonapplied six-member decision ZIP SHA-256 `a71f6377307ec80e2bf4d01ecf6693191c4e1ae05628a42e9fc63acb3bb3dfbe` | Historical snapshot at designation-instrument acceptance: Designation decisions A–D are prepared, but authoritative allocation, P4/custody, state and installable REAL release remain unassigned; private evidence is not published here. |
 | Final A0012 consolidated NONPRODUCTION engineering — accepted 2026-11-27 | 73-file revision `f17a0264f7fb7fb0c1b0aab969c2b68ea67be0453c94ddf59aae690aae24cfe4`; `QTRP_A0012_REAL_INTERFACE_DURABLE_COMPLETION_NP_V1_EVIDENCE.zip`, SHA-256 `e38fac284d75fd8d2f12bbbb7e7626db4bfde780979098f02bd955357b251b55` (293 members) | Accepted 59/59 interface and subsequent 32/32 durable/source/affected-regression qualifications, separately scoped with unaffected evidence reused. Actual synthetic filesystem evidence ran as UID501; modeled roles do not extend prior D3 OS evidence or establish actual REAL designation, installation, state/custody conformance, provider behavior or scientific acceptance. See [technical completion and exact limits](../reports/automation_reliability_engineering_v1_completion.md#accepted-final-consolidated-nonproduction-engineering--2026-11-27). |
+
+## Accepted prospective candidate and typed D1 evidence
+
+These records index the engineering continuation after the November 27 73-file closure. They identify logical artifacts, not host locations or live custody.
+
+### Accepted source lineage
+
+| Source reference | Revision SHA-256 |
+| --- | --- |
+| Corrected 73-file provider-binding reference | `660da69834f361948cea31047c9312faa05d5200a2ac74c285d5a4cd5142de1f` |
+| Accepted 77-file prospective candidate | `9d8def715c3bf86c27295183f638eb4bbe3e960a480e53a06b3698764fa5b9ca` |
+| Accepted amended 77-file typed-D1 reference | `a887c6bc7cf6eb10418c043c5bb69f17f496e730e4d4622f227368314e2b352d` |
+| Accepted credential-corrected 77-file successor | `b8602f5dfc5cf7ec1cb08337645bfc0a85b076fb791ab7bb7e226ae6bb33f4a3` |
+
+The first correction retains 66 parent files and changes seven for provider binding/dependent pins; the prospective candidate adds four and preserves all 73. The typed-D1 continuation changes two and preserves 75; rebinding preserves all 77. The credential correction changes the selector and launcher only, preserving 75 amended parent files. Historical references are not substituted for current selected release identities.
+
+### Adopted D1 policy identities
+
+| Artifact | SHA-256 |
+| --- | --- |
+| Original adopted amendment | `7aede1b947abf93e4ffe0a35b4cc2a18b438ce6c187c9ee7cc736bfff8b769b1` |
+| Canonical policy content | `e6b7ee0498cb174c40eab1af141430762d54cb45cf99ba8708b7290fb36096e2` |
+| Executable policy serialization | `1922729350b10533d898ef2487d93058d7b0e9ca657dcfa1d8380bb649a499ae` |
+| Prepared adoption record | `7dc45b6988a8fb864207877a5c19bff3297b775e87f44db7e80137586ee2872a` |
+
+Distinct identities: policy adoption is not actual root-persisted adoption, an allocated tuple or issued reservation.
+
+### Amended source and installation identities
+
+| Artifact (pre-credential-correction preparation; historical) | SHA-256 |
+| --- | --- |
+| Amended staging release | `a2ebcb251c68101f6112f928cae8a80abfb3d0eb2f53275ff98f1bb9b7494abb` |
+| Amended source compatibility | `63e886e6ad6c089723b0cc7a2765e54fce4fba0d9ca9c31e737b9503a40338f7` |
+| Rebound 77-file installation payload | `7f071810223aeed75eaa0203a7583da7e3f66ca052e27be4badd389d821e7c06` |
+| Target-specific release | `077edac14f79da1f535834a135cac70582bb3ac37a07f9b4c7d1b456d71e57b2` |
+| Installation compatibility binding | `6ce61c50aa7381bf76f904bdf7fb02deda84cc001b6e7db5de0403bea368cabb` |
+| Initial/successor phase closure | `164ee1b38be8bd571071ad1a7ee864fa5b7f1c77bad0ff6a09a9d0ae4c65ab53` |
+| Both phase source sets | `ee845ced6bd8a8af61d5b2aa0bd544247d5913536ae16feb39c0bcd441f71a49` |
+| Exact 21-name origin map | `1aa84004fab8082f14f35d9e6a4275933c25308fd909fe5fe66b09ed0b5ae31b` |
+
+| Artifact (credential-corrected preparation) | SHA-256 |
+| --- | --- |
+| Corrected 77-file installation payload | `941279f4f66929ae63babd01ce86368a622ae47ffc2ee714beabdff75de2e03c` |
+| Target-specific release | `e3736a8a0886fb59b2c309bb1841828b16b43616bd09743cd467cf8ea08d768f` |
+| Installation compatibility binding | `e4202841f7d29bfd3b654168c485bd0ff4edeea4d8052799fc9b8715786c9890` |
+| Initial/successor phase closure | `c522e6c6a862903f35777016f10d4cc6b9548881d2eccb62f3486f666fc85c1f` |
+| Both phase source sets | `f9e90abf1b2b4fedde443fa6f0171494ec326e57caa9c77fcca53334c78e1ff0` |
+| Exact 21-name origin map (unchanged) | `1aa84004fab8082f14f35d9e6a4275933c25308fd909fe5fe66b09ed0b5ae31b` |
+| Corrected A3 verifier | `12248669143df70a8547f63d336638424fe951900de24643b26551c67f646fc0` |
+| Corrected B3 verifier | `6622d2dfc1b4fb52c54f20ee4c7afe180d932062bd0d7ec58a97cb054ab3cccf` |
+| Corrected inert installer | `c6fb0338a67f88f8fcaaaa6ffe38bbdb34d5dd7a7236ab437fa0c1e9f3a20af6` |
+
+Both payloads were authenticated against their respective source inventories. Only the corrected preparation was selected for the revised authorized installation. Accepted OWNER-reported actual-host evidence records corrected A3 PASS, B1 inert installation of the exact target release PASS and independent root/UID502 source readbacks PASS. Exact installation/readback receipt identities remain Owner-private. These observations establish bounded inert installation and selected source-bootstrap conformance, not live custody, full REAL source/case admission or execution authority.
+
+### Accepted evidence archives
+
+| Logical archive filename | SHA-256 | Total members |
+| --- | --- | ---: |
+| `QTRP_A0012_ACTUAL_REAL_READINESS_V1_EVIDENCE.zip` | `03c68f6579dfd0f40f41fc22f60a015b4c6ecf4066e7831bd2c1b3bd0f4b799b` | 121 |
+| `QTRP_A0012_PROSPECTIVE_REAL_CANDIDATE_INTEGRATION_V1_EVIDENCE.zip` | `988bf0932f7492e6006fe4b35426f0578ff4e6000d89abba9347d4d5ced1fe7b` | 2413 |
+| `QTRP_A0012_TARGETED_D1_RESOLUTION_AND_OPERATING_PREPARATION_V1_EVIDENCE.zip` | `8b522ba3c80b097593b7411117e667cc939969b4adc57a973fa508007abbdbbc` | 223 |
+| `QTRP_A0012_ADOPTED_D1_INSTALLATION_REBINDING_V1_EVIDENCE.zip` | `7b9da19d61ba4e1d6c06ac9f6cf679b1581ea53d45cdcb53d5b223fc6ce51d35` | 189 |
+| `QTRP_MACOS_RESTRICTED_CREDENTIAL_CONTEXT_CORRECTION_V1_EVIDENCE.zip` | `5b47c98794258e9d53084fba427c8a875bb882c8902cd27ee90f034733214750` | 142 |
+
+All five archive hashes, ZIP CRCs and 3,083 manifest-listed member lengths/hashes were independently verified by MANAGING. Qualification matrices, inventories, preservation receipts and actual-host observations are separate Owner-private evidence; preparation archives do not themselves establish later operating observations. See the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-prospective-candidate-typed-d1-and-operating-preparation--2026-11-28) for scopes and limits. This index establishes no live custody, backup, operating permission or REAL source designation. Consult PROJECT_CONTEXT.md for current lifecycle and authorization state.
 
 ## Accepted milestone boundaries and usage
 

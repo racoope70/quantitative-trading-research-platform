@@ -169,8 +169,79 @@ All relevant durability test processes ran as **UID501**. UID502 runtime identit
 
 Actual provider qualification remains unestablished. The separate prior native diagnostic retains **CONTAINED_TIMEOUT__ZERO_OUTPUT__CLEANUP_VERIFIED**, cause UNKNOWN and an exhausted invocation allowance. Safe nonsecret configuration-prefix observations do not establish entitlement, effective UID502 configuration or effective request/stream retries. No provider invocation, credential body or protected scientific access occurred in this milestone documentation.
 
-### Current policy and retained actual-readiness holds
+### Policy and retained actual-readiness holds at 2026-11-27
 
 The Owner accepted the **existing project-wide D1 allocation policy design**. Earlier proposed-policy findings above remain dated history. Acceptance does not establish authoritative domain/alias coverage, complete USED/RESERVED/RETIRED inventory, collision absence, actual exclusive issuer control or an actual tuple. **NO_TUPLE; RESERVATION = NOT_ISSUED.** Current D2 P4 remains **conditional and unissued**. Existing accepted D3 assignments and configuration remain closed; no routine reappointment is required. Actual REAL release designation, source/state conformance and provider qualification remain unestablished.
 
 D02 remains **ACCEPTED_WITH_EXACT_LIMITS__CLOSED** for the original ordered 25 scientific identities at positions 1776–1800. Original Attempt 11 remains permanently controlled-stopped with consumed, nonreusable authority; the original 275 records and Source64 remain immutable. Gate 0C and REAL A0012 remain **NOT AUTHORIZED**; U0013 remains **PROHIBITED**. Engineering closure supplies no identity issuance/reservation, provider invocation, credential/protected access, REAL installation, state initialization or authority issuance/consumption permission. OWNER remains final authority, ChatGPT MANAGING and Codex MAIN_ENGINEER. C6 and the existing scientific roadmap, future phase sequencing and separate entry/authorization gates remain unchanged.
+
+## Accepted prospective candidate, typed D1 and operating preparation — 2026-11-28
+
+This section records subsequent accepted engineering and bounded actual operating observations. It does not reopen the November 27 completion, control current lifecycle state or grant execution authority.
+
+### Targeted actual-readiness correction
+
+Following the accepted 73-file durable engineering closure, the offline provider-plan defect was corrected so the selected backend is explicitly bound to planned command arguments rather than merely recorded as metadata. Corrected 73-file revision: `660da69834f361948cea31047c9312faa05d5200a2ac74c285d5a4cd5142de1f`. Eight directly affected NONPRODUCTION qualification groups passed; unaffected accepted engineering was not repeated. This establishes offline provider-plan binding, not actual-provider behavior.
+
+### Accepted 77-file prospective REAL candidate
+
+The isolated candidate added `prospective_case_selection_v1.py`, `prospective_case_state_v1.py`, `prospective_case_execution_v1.py` and `provider_launch_control_v1.py`, preserving all 73 corrected parent source files. The interfaces provide prospective case selection, external release/phase binding, independent state persistence, controlled authority publication and delivery, exclusive claim/consumption, predispatch context and bounded provider capture controls. Revision: `9d8def715c3bf86c27295183f638eb4bbe3e960a480e53a06b3698764fa5b9ca`.
+
+| Qualification scope | Accepted result |
+| --- | --- |
+| Prospective case selection | 20/20 |
+| Physical synthetic state, fault and anchor handling | 19/19 |
+| Offline provider collector | 20/20 |
+| Final directly affected joined integration | 9/9 |
+| Reconciled unaffected joined integration | 7/7 retained |
+| Physical partial-delivery failure check | 1/1 |
+
+The additional 1/1 physical partial-delivery failure check exercised an actual Unix-domain socket delivery failure following durable publication and delivery commitment. Replay was rejected and independent genesis remained unclaimed. The 9/9 final, 7/7 retained and 1/1 additional checks represent 17 distinct joined scenarios. All qualification scopes overlap and reuse dependencies; they are not an additive independent scientific test count.
+
+Physical synthetic operations ran under UID501. UID0 publication/attestation, UID502 consumption, peer credentials and ownership/access projections were modeled. A fixed synthetic Python child executed and was reaped within the qualified boundary. No actual provider request, REAL authority or scientific acceptance was established. Public native invocation and prospective REAL-proof entry remain closed. Physical persistence and retained-record replay do not establish malicious-root or consumer rollback resistance, power-loss guarantees, remote cancellation or arbitrary kernel-stall containment.
+
+### Adopted typed-domain D1 allocation policy
+
+The Owner adopted the exact reviewed amendment under `ADOPT_TYPED_D1_POLICY__ACCEPT_QUALIFIED_SOURCE__REBOUND_INSTALLATION__ADVANCE_PROVISIONING`. Amendment SHA-256: `7aede1b947abf93e4ffe0a35b4cc2a18b438ce6c187c9ee7cc736bfff8b769b1`.
+
+The amendment establishes one closed, versioned prospective independent U0012 identity domain under namespace `PRIMARY_S05_U0012_INDEPENDENT_V1`. The complete canonical typed identity is bound to selection, allocation, P4, state, publication and execution context. It requires one lifetime allocation, explicit coordinates/ordinal, exclusive accountable issuance, permanent nonreuse (including uncertain partial issuance), rejection of aliases/downgrades/cross-domain substitutions, and preservation of historical identities and consumed authority.
+
+Historical allocation coverage remains UNKNOWN. The complete historical-inventory prerequisite is superseded only within this prospective typed scope; no complete historical inventory or untyped global uniqueness is claimed. Two existing identity-policy files changed and 75 remained byte-identical. Amended revision: `a887c6bc7cf6eb10418c043c5bb69f17f496e730e4d4622f227368314e2b352d`. Typed integration qualified 18/18 and exclusive persistence 4/4, solely in NONPRODUCTION with modeled privileged/runtime roles. Adoption is distinct from actual immutable adoption persistence, exclusive issuer custody, coordinate selection and reservation. No actual tuple, ordinal or reservation was issued; P4 remains conditional and unissued.
+
+### Accepted diagnostic and amended-source installation preparation
+
+The Owner accepted diagnostic-only provisioning and installation rebinding. All 77 typed-D1 source files remained unchanged in that rebinding; the earlier unamended payload was superseded for future installation while its evidence was preserved. The rebound payload and release/compatibility/phase/origin identities are indexed in the source locator as a historical preparation, subsequently superseded by the credential-corrected package below.
+
+Focused installation qualification retained eight unaffected rebinding checks and passed the final 7/7 permission follow-up. Four intermediate affected checks were superseded; earlier 18/18 preparation evidence was reused. Diagnostic preparation qualified 24/24 corrected base checks, 3/3 runtime-guard follow-ups and 4/4 final targeted checks. Failed and intermediate artifacts remain preserved. These scopes overlap and reuse evidence. Synthetic fixtures, physical unprivileged safe-file checks, modeled principal/access boundaries and static command/source/pin verification did not establish actual UID502 operation, installation, provider authentication/behavior or REAL conformance.
+
+### Actual operating observations and credential correction
+
+The Owner authorized the six specified provisioning, installation and readback operations under `AUTHORIZE_BOUNDED_DIAGNOSTIC_PROVISIONING__AUTHORIZE_AMENDED_SOURCE_INERT_INSTALLATION__PRESERVE_EXECUTION_HOLDS`. The actual-host results below are OWNER-reported Terminal observations accepted by MANAGING within their scopes.
+
+| Operating observation | Recorded result and limit |
+| --- | --- |
+| A1 — Diagnostic-only provisioning | PASS; exact pinned native executable provisioned without invocation. |
+| A2 — Independent root byte/layout readback | PASS; executable identity, length and original provisioning receipt reconciled. |
+| Original A3 — Restricted UID502 verification | FAIL; exact restricted group-context guard rejected. Historical failure retained. |
+| Corrected A3 — Restricted kernel credentials and effective access | PASS; checked same-process transition, exact real/effective IDs and kernel groups, all six access predicates, bounded child exit/reap. |
+| Revised B1–B3 — Inert source installation and independent readbacks | PASS in all three separately accepted operations: inert installation of the exact corrected release, independent root source readback and restricted UID502 consumer source readback. |
+
+Native executable SHA-256: `17ae582b1048415503cf9455e677fd75c5b25ced17f20b883e55946fc5eeb679`; length 256,856,672 bytes. The informational disabled marker is not OS-level execution prevention.
+
+The separately authorized bounded read-only diagnosis identified `EXACT_RESTRICTED_IDS_REQUIRED` as the first rejecting guard. Expected real/effective UID/GID were observed but Python's account group report differed from the required restricted context; effective-access checks were not reached. Python's documented macOS reporting behavior explains the interface mismatch. Neither the actual kernel groups nor effective privileges of that earlier failed process were established.
+
+The Owner authorized a focused correction of the shared credential mechanism, including A3, B3 and the future launcher. The corrected 77-file successor changes `prospective_case_selection_v1.py` and `provider_launch_control_v1.py` only; 75 files are byte-identical and D1 policy bodies and historical engineering remain preserved. It establishes a checked same-process credential transition followed by strict kernel readback on the exact supported Darwin/x86_64/Python ABI, rejects unexpected IDs/groups, unsupported interfaces, stale proof and verification failures, and retains existing access-denial requirements. It is checked control-flow provenance in reviewed pinned code, not a universal process/session isolation or malicious in-process mutation guarantee. Deployment controls were rebound without installing the source.
+
+The scoped correction retained 27/27 credential and 21/21 coupled checks, with 6/6 affected source/command, 9/9 failure/supervision and 5/5 final reporting/bootstrap follow-ups. These overlapping scopes reuse unaffected evidence. UID0/UID502 transitions were modeled; three physical UID501 supervision children were reaped and independently observed absent. One disclosed creation-mode error was corrected only in seven newly created evidence directories; no existing operating permissions or ACLs were changed according to the preservation record.
+
+The corrected actual A3 returned `UID502_EFFECTIVE_ACCESS_READBACK_PASS`, exit 0, real/effective UID and GID 502, kernel groups exactly `[502]`, and confirmed a checked same-process transition. The account-reported list still contained additional memberships; it was observational only. All six actual predicates passed: trusted ancestry denied-write, native read/execute and denied-write, root controls read and denied-write/execute, private diagnostic directory access, denied root-attestation traversal/write, and denied Owner-home traversal/write. The child exited 0 and was reaped. Native executable identity, length and original provisioning receipt matched A1/A2; native executions, credential reads and filesystem mutations were reported as zero. The result establishes restricted credentials and effective access for this exact tested scope; it does not retroactively qualify the original failed process, establish full REAL admission, provider entitlement/authentication/network enforcement/retries, or qualify a future launcher session.
+
+The Owner accepted the credential engineering and authorized corrected A3 and conditional revised inert installation. MANAGING accepted actual corrected A3 and the subsequent B1, B2 and B3 results. B1 returned `PASS_INERT_INSTALLATION_ONLY`, with exact target release `e3736a8a0886fb59b2c309bb1841828b16b43616bd09743cd467cf8ea08d768f` and measured installation readback; B2 and B3 returned `PASS_INDEPENDENT_INERT_SOURCE_READBACK` for root and consumer respectively. All three authenticated commands returned exit 0. The independent readbacks bind the installed source inventory, release/phase/compatibility, applicable custody/access predicates and selected definition-only selector bootstrap before and after load. B3 additionally required the checked restricted kernel credential transition. Exact operating receipt identities and Terminal outputs remain Owner-private; no independent live-host observation by MANAGING is claimed. The six-operation milestone is closed within these exact scopes, not full 21-component admission, an allocated case, REAL state/authority or provider execution. The preceding amended77 preparation remains historical evidence and must not be substituted for the installed corrected release.
+
+### Evidence provenance and review limits
+
+MANAGING authenticated the five post-November 27 engineering/preparation archives, all 3,083 manifest-listed member lengths and hashes and ZIP CRCs. The accepted source lineage, successor and payload identities are indexed in the source locator. The engineering qualification receipts document CODEX-reported test execution; actual operating observations are OWNER-reported Terminal results. Archive authentication does not independently observe the current Mac filesystem or effective permissions. Logical filenames and safe artifact identities are published; private paths, custody receipts, credentials and protected scientific payloads are not. No off-host backup or live custody guarantee is inferred.
+
+### Retained scientific and authorization boundaries
+
+D02 remains `ACCEPTED_WITH_EXACT_LIMITS__CLOSED`; original Attempt 11 remains permanently controlled-stopped with consumed, nonreusable authority; original 275 records and Source64 remain immutable. Actual provider invocation remains separately held on entitlement, authentication custody, network enforcement, effective retry behavior and applicable runtime/execution controls. Actual D1 adoption persistence/reservation, current P4, independent REAL genesis, external-anchor custody, full REAL source/case admission beyond the accepted inert readbacks, protected transport, native dispatch and REAL proof conformance remain unestablished. Gate 0C and REAL A0012 remain unauthorized; U0013 remains prohibited. Scientific roadmap, methodology, C6 completion and future phase authorization requirements are unchanged. This report is nonauthorizing; consult PROJECT_CONTEXT.md and applicable Owner decisions.

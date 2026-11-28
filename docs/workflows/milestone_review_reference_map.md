@@ -40,6 +40,7 @@ Git history and the working tree verify implementation and completion evidence. 
 | What lifecycle state or authorization applies? | [Project Context](../../PROJECT_CONTEXT.md) (controlling current state) |
 | Which accepted A0012 D3 and D1 engineering milestones apply? | [Accepted automation milestones](#accepted-a0012-automation-milestones--2026-11-24) and the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-d3-operating-configuration-and-d1-identity-engineering--2026-11-24) |
 | What final NONPRODUCTION engineering closure and limits apply? | [Final accepted engineering milestone](#accepted-final-a0012-nonproduction-engineering--2026-11-27) and the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-final-consolidated-nonproduction-engineering--2026-11-27) |
+| What prospective candidate, typed-D1 and operating evidence followed the final 73-file engineering closure? | [Subsequent accepted engineering milestone](#accepted-a0012-prospective-candidate-and-operating-evidence--2026-11-28) and the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-prospective-candidate-typed-d1-and-operating-preparation--2026-11-28) |
 | What are the phase requirements and entry/exit conditions? | [Major phase flow](#3-major-phase-flow) |
 | Which Owner decision or curated `2v` evidence applies? | [Curated decision and evidence lookup](#8-canonical-c0-c1-c2-c3-c4-and-c5-curated-lookup) |
 | Which accepted C6/universe scientific evidence applies? | [Scientific evidence index](#13-accepted-scientific-evidence-registry); follow its recorded source decisions and reports |
@@ -991,6 +992,8 @@ existing roadmap, completed C6, and separate C7-and-later scientific gates.
 
 ### Accepted final A0012 NONPRODUCTION engineering — 2026-11-27
 
+This dated entry retains the accepted engineering and policy status at the November 27 milestone. Subsequent policy adoption and operating observations are recorded below. Consult PROJECT_CONTEXT.md for current lifecycle and authorization state.
+
 The Owner accepted and closed the consolidated original-lineage U0012 engineering
 milestone within its tested NONPRODUCTION limits: **59/59** reviewed interface
 qualification, followed by **32/32** targeted durable integration (16 physical
@@ -1015,6 +1018,18 @@ Gate 0C/REAL A0012 remain unauthorized; U0013 remains prohibited. This map remai
 nonauthorizing; OWNER, ChatGPT MANAGING and Codex MAIN_ENGINEER retain their
 existing roles. The rich roadmap, completed C6 and all future scientific phases
 and entry gates remain unchanged.
+
+### Accepted A0012 prospective candidate and operating evidence — 2026-11-28
+
+Following the accepted 73-file closure, targeted actual-readiness preparation corrected the offline provider-selection binding. The subsequent 77-file prospective candidate added four modules for case selection, independent state, execution-context integration and provider launch control, preserving all 73 corrected parent files. The Owner accepted the candidate within its demonstrated NONPRODUCTION scope.
+
+The later two-file typed-D1 amendment qualified 18/18 integration and 4/4 exclusive persistence, preserving 75 parent files. The Owner adopted the exact amendment, retaining historical nonreuse and UNKNOWN historical coverage while replacing the complete historical-inventory prerequisite only within the defined prospective typed domain. The installation payload was rebound without changing those 77 source files; diagnostic-only provisioning and inert installation preparations were accepted.
+
+Actual diagnostic provisioning and independent root readback passed. The original restricted credential verification failed closed. A targeted macOS correction changed two source modules, preserved the other 75, and rebound the dependent deployment controls. The corrected actual-host verification passed the restricted kernel credential and all six effective-access predicates. The historical failure remains visible. The revised 77-file inert installation and independent root and restricted UID502 source readbacks subsequently passed on the actual host, completing the bounded operating milestone without establishing full REAL admission or execution.
+
+See the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-prospective-candidate-typed-d1-and-operating-preparation--2026-11-28) for qualification, operating observations and limitations, and the [source evidence locator](source_evidence_locator.md#accepted-prospective-candidate-and-typed-d1-evidence) for exact artifact identities.
+
+This entry is nonauthorizing milestone history. Current lifecycle and authorization state is governed only by PROJECT_CONTEXT.md and applicable Owner decisions. No scientific roadmap, methodology, future entry gate or authorization boundary is changed.
 
 ## 13. Accepted scientific evidence registry
 
