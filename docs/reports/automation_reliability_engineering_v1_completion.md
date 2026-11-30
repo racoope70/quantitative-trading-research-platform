@@ -245,3 +245,63 @@ MANAGING authenticated the five post-November 27 engineering/preparation archive
 ### Retained scientific and authorization boundaries
 
 D02 remains `ACCEPTED_WITH_EXACT_LIMITS__CLOSED`; original Attempt 11 remains permanently controlled-stopped with consumed, nonreusable authority; original 275 records and Source64 remain immutable. Actual provider invocation remains separately held on entitlement, authentication custody, network enforcement, effective retry behavior and applicable runtime/execution controls. Actual D1 adoption persistence/reservation, current P4, independent REAL genesis, external-anchor custody, full REAL source/case admission beyond the accepted inert readbacks, protected transport, native dispatch and REAL proof conformance remain unestablished. Gate 0C and REAL A0012 remain unauthorized; U0013 remains prohibited. Scientific roadmap, methodology, C6 completion and future phase authorization requirements are unchanged. This report is nonauthorizing; consult PROJECT_CONTEXT.md and applicable Owner decisions.
+
+## Accepted Operation E recovery and successor78 deployment — 2026-11-29
+
+This dated continuation preserves all earlier accepted engineering and operating observations, including those recorded through PR #94. The report remains nonauthorizing. The following scopes are not additive independent scientific test counts.
+
+### Consolidated engineering and targeted corrections
+
+| Accepted preparation scope | Result and exact limit |
+| --- | --- |
+| Operation E and diagnostic/provider readiness; targeted Darwin ACL correction | Bounded nonapplied adoption-persistence and readback controls; 48/48 targeted ACL qualification for the corrected predicate. Actual provider readiness remained unresolved. |
+| Consolidated remaining operating automation | 30 focused NONPRODUCTION groups; dependent record preparation and controlled-stop fixture path, not actual allocation. |
+| Simplified end-to-end batch completion | 23 focused NONPRODUCTION groups; prepared actual-format F/G/H controls and synthetic nonaccepting terminal path. |
+| Positive execution and accepting proof path | Accepted 78-file successor; 75 of the 77 parent files preserved, two changed and one added. Nineteen final and three retained failure cases qualified in NONPRODUCTION; physical synthetic complete-state/proof route did not issue REAL proof or establish scientific acceptance. |
+| Targeted successor78 deployment rebinding | 12/12 reported focused groups; inert installation and independent readback prepared, not executed at that qualification. |
+| Exact home-ACL compatibility | 21/21 focused groups. Narrow recognition of the exact protective deny-delete home-directory ACL; strict ACL absence elsewhere retained. No actual ACL modification. |
+| Consolidated pre-provider preparation | 26 distinct focused passing groups (matrix summary says 25); recovery, deployment and F/G/H joined fixture ended at sequence 0/PENDING with no journal or execution authority. |
+| Native thread-context correction | 23 focused groups; fixed fresh-interpreter workers via posix_spawn for recovery, source readback and initialization. UID501 fixture reproduced native thread creation after os.getgroups(); failed privileged process's exact thread count and cause remain unknown. No weakening of worker credential checks. |
+| Bootstrap path-type correction | 12 focused regression groups; corrected generated Path initialization and regenerated operating commands, with all 12 runtime controls unchanged. |
+
+These preparations reused previously accepted source/qualification dependencies. Native and synthetic test results are CODEX-reported. Privilege, root/consumer custody and actual genesis were modeled in relevant fixtures; physical UID501 tests do not establish actual REAL execution. MANAGING authenticated all ten uploaded archives, CRCs and 3,596 manifest-listed file lengths/hashes; the 78 source members match byte-for-byte across the positive-path, deployment, consolidated pre-provider and native-thread archives. The final correction preserves the 12 runtime control hashes. See the [source evidence locator](../workflows/source_evidence_locator.md#accepted-operation-e-and-successor78-evidence) for logical identities. No live-host, independent backup or durability guarantee follows.
+
+### Actual Operation E — adoption persistence and retention recovery
+
+The original actual persistence action failed at `E_EXTENDED_ACL_OR_UNSUPPORTED`; Owner read-only observations showed a protective home-directory ACL and an empty anchor. Its exact failing descriptor was not established. The corrected action subsequently failed at `E_RETENTION_CUSTODY` after four immutable adoption records were present; Owner read-only observations established all four expected lengths and SHA-256 hashes, root ownership/group 502 and mode 0440, and an empty retention directory with UID0/GID20/mode0700 rather than required GID0. No successful historical persistence receipt was written. Both failed allowances remain consumed.
+
+The targeted recovery sequence preserved the anchor records and prepared a descriptor-bound group correction of only the existing empty retention directory, with distinct recovery and independent readback evidence. The first recovery sequence stopped at `E_FORK_MULTITHREADED_OR_UNOBSERVED_STOP`; the subsequent Owner diagnostic showed unchanged records and unchanged empty GID20 retention, and a fresh process returned two successful single-thread kernel measurements. The next corrected bootstrap stopped with TypeError before the intended operating path; the generated string/Path defect was corrected. These failures remain historical evidence, not successes. The successful corrected sequence reused the authenticated reviewed input and reported `PASS_RETENTION_RECOVERY_ONLY`, `PASS_INDEPENDENT_RECOVERY_READBACK`, `PASS_PRE_PROVIDER_STAGE_ONLY`, exit 0. Both original-record repersistence and original Action1 success assertion were false. MANAGING accepted the recovery receipt, independent readback and recovered-E envelope identities from the Owner's Terminal output; no direct live-host verification by MANAGING is claimed. The Owner accepted this milestone and authorized the subsequent exact deployment sequence. Actual Operation E is closed through recovery, not repeat adoption persistence.
+
+### Actual successor78 — inert deployment and independent source readback
+
+The selected 78-file positive-path source revision is `f4f51f282d2df196951addc903303760e4e171e3254e2b79742774214bc96fc7`; the target-specific release is `9a3fc50c912c2fbe97af2732acf2a68e2e8ccab25b63dcc43408083966a7625f`. The accepted original77 installation remains historical and preserved, not substituted for the selected successor. The deployed source/delivery arrangement reuses the accepted anchor/runtime separation; no new state or case is inferred. The prepared readback covers the selected 35 module aliases and root and restricted UID502 source boundaries.
+
+| Actual OWNER-reported observation | Accepted result |
+| --- | --- |
+| Authentication, recovered-E envelope check and deployment input verification | PASS |
+| Inert installation | `PASS_INERT_INSTALLATION_ONLY`; exact target release match |
+| Independent root and UID502 source readbacks | `PASS_SUCCESSOR_SOURCE_ONLY_READBACK`; distinct root and restricted readback identities |
+| Consolidated deployment | `PASS_INERT_DEPLOYMENT_AND_INDEPENDENT_SOURCE_READBACK`; `PASS_PRE_PROVIDER_STAGE_ONLY`; exit 0 |
+| Actual case admission, dispatch, state initialization and provider invocation | All false |
+
+The Owner accepted Stage 2 within these demonstrated limits. Operating receipt identities and Terminal transcripts remain Owner-private. Actual operating conformance is accepted within the reported sequence, not a live source/custody or all-future-process guarantee. No independent live-host readback by MANAGING is claimed. Stages 1 and 2 are closed; do not repeat accepted work absent material contradiction.
+
+### Remaining material and authorization boundaries
+
+At the Stage 1/2 boundary, Stage 3 material reconciliation and F/G/H were still outstanding; the preferred ordinal was then only a candidate. The subsequent accepted operating results below supersede that historical status. A prepared frame destination or synthetic frame cannot substitute for genuine evidence; no protected access is granted by this report. A consolidated sequence is not an atomic rollback guarantee; partial or uncertain irreversible results stop without automatic retry or replacement.
+
+D02 remains accepted with exact limits, original Attempt 11 remains permanently stopped with consumed nonreusable authority, and original275/Source64 remain immutable. Provider qualification, entitlement/authentication custody, native origin/request control, protected runtime transport, execution authority, native dispatch and REAL proof remain unestablished. Gate 0C and further REAL execution remain unauthorized; U0013 remains prohibited. C6/fixed42, GOV-DEC-0018, methodology and future phase gates remain unchanged.
+
+## Accepted independent pre-provider operating completion — 2026-11-30
+
+D02 original-U0012 lineage and D3 restricted operating configuration remain accepted within their exact limits. Stage3 material reconciliation selected the immutable historical scientific preparation reference separately from the successor78 deployment. A separately authorized two-object protected metadata producer validated the 500-row population metadata and selected the 25 original U0012 positions 1776–1800 after a targeted device-identity correction. Its authorization is consumed; no runtime frame or scientific acceptance resulted.
+
+Actual F permanently reserved typed ordinal1 under the adopted prospective domain; G persisted current case-specific P4, case and selection. The original Stage3 invocation stopped after F/G and external anchor persistence; those records were preserved, not reissued. A targeted H-only correction identified read-only directory traversal incompatibility. Under explicit Owner authorization, exactly two root-owned ancestors changed from 0711 to 0715, adding other-read permission and disclosing immediate directory-name visibility; ownership and write restrictions were unchanged. Confirmation, repair, read-only preflight and H completion each reported exit 0. Source78 was preserved.
+
+The Owner-reported final `QTRP_PRE_PROVIDER_OPERATING_READBACK_V1` was accepted by MANAGING: F/G hashes matched prior observations; restricted UID/GID502 and kernel groups [502] were reported; initialization and independent attestation agreed on case, identity, checkpoint, snapshot, head and state binding. Sequence 0, U0012 PENDING, journal absent/unclaimed, terminal NONE and scientific acceptance false are the accepted genesis conditions. No provider invocation, execution-authority issuance/consumption, Gate 0C or Attempt12 occurred. Actual Stage1–3 and F/G/H are closed. This is accepted actual operating evidence, not a fresh live-host verification by MANAGING or an execution permit.
+
+## Native provider qualification — unresolved
+
+Native provisioning was previously accepted. The single version diagnostic ended with contained timeout, zero output and verified cleanup; cause unknown, allowance exhausted. The retained official 0.157.0 release byte comparison is CODEX-reported; the pinned upstream merge rule independently confirmed by MANAGING preserves the built-in openai configuration, leaving request/stream retry defaults 4/5 despite the proposed overrides. The retry loop permits up to five eligible HTTP operation attempts, not necessarily five completed inferences. The existing launch entry remains fail-closed; the collector is not a launcher or request-count enforcer.
+
+The proposed named custom native provider `qtrp_openai_one_shot` addresses the reserved-ID conflict, but is non-applied and not qualified. Same native executable, service and candidate model are retained for review. Authentication choice remains subject to applicable custody, entitlement and bootstrap requirements; API-key support is not proof of runtime entitlement or request control. Remaining mandatory whole-client request/retry, event, origin and containment predicates require closure under the existing contract. No account/credential action, purchase, authenticated diagnostic or launch binding is authorized here. Provider qualification, then Gate 0C, then separately authorized Attempt12 remains the sequence. See the [logical evidence locator](../workflows/source_evidence_locator.md#accepted-independent-operating-and-provider-evidence).

@@ -620,6 +620,14 @@ This dated milestone preserves the accepted 73-file engineering closure and poli
 
 Detailed evidence: [technical completion report](docs/reports/automation_reliability_engineering_v1_completion.md#accepted-prospective-candidate-typed-d1-and-operating-preparation--2026-11-28) and [source evidence locator](docs/workflows/source_evidence_locator.md#accepted-prospective-candidate-and-typed-d1-evidence).
 
+### Batch0004 / Primary S05 / U0012 accepted operating milestones (2026-11-30)
+
+The preceding dated snapshots remain historical evidence. Within the existing bounded independent original-lineage U0012 continuation, actual Operation E adoption persistence and retention recovery are accepted and closed; independent recovery readback passed without rewriting the four original adoption records or asserting success of the failed original persistence action. Actual successor78 inert installation and independent root/UID502 source readback are accepted and closed. These are OWNER-reported actual operating outcomes accepted by MANAGING; they establish bounded installed-source/readback conformance, not current live custody, full REAL case admission or scientific acceptance.
+
+The typed-domain policy remains effective within its exact prospective scope; historical allocation coverage remains UNKNOWN. Actual Stage3 material reconciliation and F/G/H are accepted and closed: permanent typed ordinal1 reservation, case-specific P4 and independent REAL genesis with matching attestation. The case is at sequence 0/PENDING with no claimed execution journal; this is pre-execution operating readiness, not scientific acceptance. The bounded protected frame metadata operation is closed and its access authority consumed. Provider qualification remains held: the pinned native built-in provider retry behavior conflicts with the accepted one-request/zero-retry contract. A custom native provider configuration is under bounded non-applied review only. Protected runtime transport/access, native dispatch, REAL proof and execution authority remain unestablished and separately held. Gate 0C and further REAL execution (including the historically designated prospective A0012/Attempt 12) remain NOT AUTHORIZED; U0013 remains PROHIBITED. D02 remains closed, original Attempt 11 remains permanently stopped with consumed nonreusable authority, and original275 and Source64 remain immutable. C6 completion, fixed42, GOV-DEC-0018 and all future scientific entry gates are unchanged. No checkpoint tracker or new authorization is created here.
+
+See the [accepted operating evidence and limitations](docs/reports/automation_reliability_engineering_v1_completion.md#accepted-operation-e-recovery-and-successor78-deployment--2026-11-29) and [source evidence locator](docs/workflows/source_evidence_locator.md#accepted-operation-e-and-successor78-evidence).
+
 ## 4. Authoritative material-decision pointers
 
 C5 completion and closure are recorded in:
