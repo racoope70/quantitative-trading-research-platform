@@ -1031,6 +1031,12 @@ See the [technical completion report](../reports/automation_reliability_engineer
 
 This entry is nonauthorizing milestone history. Current lifecycle and authorization state is governed only by PROJECT_CONTEXT.md and applicable Owner decisions. No scientific roadmap, methodology, future entry gate or authorization boundary is changed.
 
+### Accepted Operation E recovery and successor78 deployment — 2026-11-29
+
+The subsequent consolidated operating automation and positive execution/proof engineering were accepted within their NONPRODUCTION limits. Targeted deployment, ACL, retention recovery, fresh-interpreter and bootstrap corrections preserved the selected 78-file source and scientific mechanisms. Actual Operation E recovery and independent readback then passed without repersisting adoption records or converting historical failures into successful persistence receipts. Actual successor78 inert installation and independent root and UID502 source readbacks passed. Both operating milestones are closed within the accepted OWNER-reported scope.
+
+See the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-operation-e-recovery-and-successor78-deployment--2026-11-29) and [source evidence locator](source_evidence_locator.md#accepted-operation-e-and-successor78-evidence) for evidence and exact limits. The historical engineering records above remain unchanged. These earlier milestones did not themselves establish F/G/H. Subsequent accepted Stage3 material reconciliation, permanent reservation, current P4 and independent genesis/attestation closed F/G/H on 2026-11-30. Provider qualification remains held; neither these milestones nor this map establish Gate 0C, REAL execution or scientific acceptance. This map supplies no authorization or active-work tracking; consult PROJECT_CONTEXT.md and applicable Owner decisions.
+
 ## 13. Accepted scientific evidence registry
 
 ```text

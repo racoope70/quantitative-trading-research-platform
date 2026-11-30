@@ -101,6 +101,58 @@ Both payloads were authenticated against their respective source inventories. On
 
 All five archive hashes, ZIP CRCs and 3,083 manifest-listed member lengths/hashes were independently verified by MANAGING. Qualification matrices, inventories, preservation receipts and actual-host observations are separate Owner-private evidence; preparation archives do not themselves establish later operating observations. See the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-prospective-candidate-typed-d1-and-operating-preparation--2026-11-28) for scopes and limits. This index establishes no live custody, backup, operating permission or REAL source designation. Consult PROJECT_CONTEXT.md for current lifecycle and authorization state.
 
+## Accepted Operation E and successor78 evidence
+
+These are safe logical identities for the post-PR #94 accepted engineering and bounded operating milestones; not live locations, access grants or private custody receipts. Prior typed-D1 preparation and corrected77 installation identities above retain their historical meaning. Actual adoption persistence is accepted through recovery. Allocation and reservation were distinct and unissued at that historical boundary; subsequent F/G/H completion is indexed below.
+
+### Selected successor and operating-control identities
+
+| Artifact | SHA-256 |
+| --- | --- |
+| Selected source revision | `f4f51f282d2df196951addc903303760e4e171e3254e2b79742774214bc96fc7` |
+| Accepted reference release (not target) | `17bbb35f9ef1f89557f54d63e910c36d04d5432638a732120c1df906fa39c514` |
+| Selected target-specific release | `9a3fc50c912c2fbe97af2732acf2a68e2e8ccab25b63dcc43408083966a7625f` |
+| Successor78 payload | `c65cc49ee4a99a18498338f366539207571511191968c41b72ee20dfafba3adc` |
+| Target compatibility | `fdef72e6e4f24eaac29f254daab72a1cb8ed3e9a81fb36eeff673bc8c84ebf28` |
+| Source closure | `98e27ba7869caf87893bb795115474064df1397f248fe7c6761564904410da3f` |
+| Initial and successor phase source sets (same identity) | `450e7cc128cff056130a0354d625225086b9f8ce543f882ab8b6ef1ca6854419` |
+| 35-name origin map | `7a2e86bdde2f6d85da26178f00bbbdcdca790cb56d4342dfecfadb12e3375301` |
+| Runtime 12-control closure | `c8ceb013b5610e9750c4054b7e98d054e4f2423715e9894921762def5faf4aba` |
+| Final fresh-worker bootstrap | `d1146589da99951a6fd7ef8fcb3dd72efee5d655c34b40eaff787a535314b8ca` |
+| Final stage bootstrap | `cc6ace3fe60d0a220bbbd34007a4a319f07b81b37e9a7b3dbcdde581da190528` |
+
+The 78-member source reference is byte-identical across the positive-path, deployment, consolidated pre-provider and native-thread packages; the final bootstrap correction does not duplicate the source. Stage 2 actual OWNER-reported installation/readback returned the exact target release and distinct inert installation, root and UID502 receipt identities, retained privately. Stage 1 recovered-E envelope and separate recovery/readback receipt identities are retained privately. These observations do not establish full REAL admission or current live custody.
+
+### Accepted continuation archives
+
+| Logical archive filename | SHA-256 | Total members |
+| --- | --- | ---: |
+| `QTRP_ACTUAL_OPERATING_READINESS_E_AND_PROVIDER_V1_EVIDENCE.zip` | `e51590e3ea029bf0aaf84c11949929dc1ef08ffb0bb8683e180fb5d3b2f1aee1` | 97 |
+| `QTRP_OPERATION_E_TARGETED_DARWIN_ACL_CORRECTION_V1_EVIDENCE.zip` | `b48f993f2cdd8509c08cbe942d675107fee293dbe6506fc319792ad272a48ddf` | 45 |
+| `QTRP_CONSOLIDATED_REMAINING_OPERATING_AUTOMATION_V1_EVIDENCE.zip` | `253adbb29eafaa34f77d03c4261e31c9f2574c768489a5dc0e906dd3928d24c2` | 219 |
+| `QTRP_SIMPLIFIED_END_TO_END_INDEPENDENT_BATCH_COMPLETION_V1_EVIDENCE.zip` | `7772dbff94614c10fcced75e83d813b67fcc6fab6381e716a61c08f5e3537676` | 456 |
+| `QTRP_COMPLETE_POSITIVE_EXECUTION_AND_ACCEPTING_PROOF_PATH_EVIDENCE.zip` | `b5c98662b80338f9dc1625552d3d779a9f16c2ef675a371787ffc0e66801660d` | 716 |
+| `QTRP_TARGETED_78_FILE_DEPLOYMENT_REBINDING_V1_EVIDENCE.zip` | `c1e990e9db04d8a76fc124d9a184288cc0ad4287b7449506c55480eaff04497f` | 272 |
+| `QTRP_TARGETED_E_HOME_ACL_AND_DEPLOYMENT_COMPATIBILITY_EVIDENCE.zip` | `7a919dc62fa33641eb2d783ef887c26794bce13a1b611d5ece1ac37ea956ef33` | 185 |
+| `QTRP_CONSOLIDATED_PRE_PROVIDER_OPERATING_COMPLETION_EVIDENCE.zip` | `3ce429e12edc287977530434612035b6ba5a894b99fad1ce18d3e47c53058612` | 706 |
+| `QTRP_TARGETED_NATIVE_THREAD_CONTEXT_CORRECTION_EVIDENCE.zip` | `dd230fb0022e48ac38b68e61931c27e6f77533a53a4ede0aa249ed61a09560f7` | 855 |
+| `QTRP_BOOTSTRAP_PATH_TYPE_CORRECTION_EVIDENCE.zip` | `7927fd9852617c692d37b5dc8ead8e147c90cac68457303916fc2477c6bd7a01` | 55 |
+
+MANAGING verified all ten uploaded archive hashes, CRCs and 3,596 manifest-listed member lengths/hashes. These include historical/nonapplied preparation and superseded operating commands; do not substitute them for the final accepted controls. See the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-operation-e-recovery-and-successor78-deployment--2026-11-29). No private paths, actual custody receipt hashes, protected bodies, current request inputs or credentials are published here. No authorization is established by this index. Subsequent accepted actual allocation, P4 and REAL genesis are referenced below.
+
+## Accepted independent operating and provider evidence
+
+The following logical identities index the accepted H correction sequence and the latest provider assessment. They are not access grants, current checkpoints or a live custody verification.
+
+| Logical archive filename | SHA-256 | Members |
+| --- | --- | ---: |
+| `QTRP_FINAL_NATIVE_PROVIDER_LAUNCH_CLOSURE_EVIDENCE.zip` | `4e54392a1140c07edf0b61e2b94998c58dd5f2b12ad5fdfb15e98c2984ea7592` | 34 |
+| `QTRP_H_ONLY_NESTED_TRAVERSAL_CORRECTION_EVIDENCE.zip` | `d81db4b7dbbbb333c9b92133a859f238ab0cfc75d65f9880ae83d4fc23400bbd` | 49 |
+| `QTRP_H_ONLY_DIRECTORY_ACCESS_CORRECTION_EVIDENCE.zip` | `12412c480deef3ec9e573bc4a2053e90e901551c9feb4b78342e329295ddfe27` | 62 |
+| `QTRP_TARGETED_H_ONLY_COMPLETION_EVIDENCE.zip` | `5f57639c31714a197992625bc94107d03c42aaa0f95f5a837b6e1432f22e66e4` | 55 |
+
+MANAGING authenticated these four uploaded archives and their manifest records in this review. Final H command output and private actual receipt identities are retained separately. The final H readback schema is `QTRP_PRE_PROVIDER_OPERATING_READBACK_V1`. The provider archive includes `inputs/EXACT_REMAINING_PROVIDER_REQUIREMENTS.json`, `inputs/PROVIDER_READINESS_AND_EXACT_INPUTS.json`, `inputs/D01_ONE_SHOT_ACTUAL_QUALIFICATION_NONAPPLIED.json`, `inputs/provider_launch_control_v1.py` and `proposal/MINIMUM_MATERIAL_DECISION_NONAPPLIED.json`. The latter is a proposal only. The positive execution/proof archive above retains the existing adapter and proof path; neither this index nor those artifacts independently authorize native dispatch. No private paths, current case receipt hashes or credentials are published here.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
