@@ -1,10 +1,11 @@
 # Direct Responses provider transition and qualification
 
-Evidence cutoff: 2026-12-03. Nonauthorizing technical report. The Owner accepted
-final compatibility disposition B (cause unresolved within authorized scope)
-and discontinued the current Direct Responses provider-qualification effort.
-Actual authenticated provider qualification and scientific operating compatibility
-were not established. This is not a finding of fundamental incompatibility.
+Evidence cutoff: 2026-12-04. Nonauthorizing technical report. The 2026-12-03
+Owner-accepted compatibility disposition B and stopping decision are retained
+as historical evidence. Subsequent narrowly authorized corrective work produced
+an Owner-accepted actual NONPRODUCTION provider diagnostic PASS (Platform03).
+Scientific operating compatibility, REAL admission and scientific acceptance
+remain unestablished. This report does not authorize execution.
 
 ## 1. Architecture transition and proportionality
 
@@ -136,7 +137,7 @@ rejection or Owner credential-entry failure. No successful provider entitlement,
 model compatibility or inference was established. Its session, authority and
 installation evidence remain closed and nonreusable, distinct from D01.
 
-## 5. Final bounded compatibility assessment and closure
+## 5. Historical bounded compatibility assessment and subsequent qualification
 
 The authenticated candidate contains OpenAI SDK 3.60.0. Its `_base_client.py`
 platform-header path invokes `platform.system()` and `platform.platform()`
@@ -231,25 +232,88 @@ The corrected harness failure triggered the expressly authorized final stopping
 rule. ADMIN accepted the closure, and the Owner accepted disposition
 `B__CAUSE_UNRESOLVED_WITHIN_AUTHORIZED_SCOPE` and discontinued the current
 provider-qualification effort. The accumulated engineering and operating burden,
-not merely API expense, informed the decision. No further experimental
-correction, retry, compatibility investigation, diagnostic or engineering
-expansion is authorized. Both A/B branches remained unexecuted; authenticated
-provider qualification and scientific operating compatibility remain
-unestablished. Both historical diagnostic sessions and consumed authorities
-remain closed and nonreusable.
+not merely API expense, informed the decision. At that cutoff, no further
+correction, retry, investigation, diagnostic or engineering was authorized.
+Neither A/B branch had run; provider and scientific compatibility were not
+established. The original D01 and Fresh02 sessions remain closed and nonreusable.
+
+### Owner-authorized offline comparison and Platform03 correction — 2026-12-04
+
+The Owner restored the original automation objective and separately authorized
+one targeted offline preparation correction. Environment normalization removed
+only the known macOS-added variable before experimental operations, retained
+strict equality for the required environment and rejected other differences.
+The corrected harness ran the intended A/B comparison on the Owner host.
+
+| Offline observation | Ordinary SDK (A) | Explicit platform binding (B) |
+| --- | --- | --- |
+| Observed platform subprocess attempts | `uname -p`, `file` | None |
+| Mock requests | 1 | 1 |
+| Request wire length / identity | 646 bytes / accepted pin | Identical |
+| Measured platform headers | Matched | Identical |
+| Network-denial probe / cleanup | PASS / PASS | PASS / PASS |
+
+Both conditions exited successfully with zero audit violations, provider
+invocations, real credential reads or scientific accesses. The Owner accepted
+`SUPPORTED_SUBPROCESS_FREE_BINDING__OFFLINE_ONLY`. This reproduces the suspected
+SDK behavior, but does not identify the historical Fresh02 descendant.
+
+The separately accepted Platform03 derivative applies the version-specific
+`client._platform = "MacOS"` binding before platform-dependent request
+preparation, with bounded host compatibility checks. Three of 18 source
+modules and necessary dependent preparation pins changed; 15 modules and all
+2,450 SDK/dependency members were preserved byte-for-byte. MANAGING reported
+29/29 targeted static, identity, modeled factory and preparation checks; ADMIN
+reviewed the artifact and the Owner accepted it. These modeled checks are not
+another actual SDK or scientific qualification. The SDK was not modified.
+
+### Actual Platform03 provider diagnostic — 2026-12-04
+
+Distinct inert installation and independent readback passed, followed by the
+actual no-invocation preflight and nonsecret invocation-binding publication.
+The Owner authorized exactly one diagnostic under the existing request,
+containment, credential, capture, one-submission and zero-retry controls.
+The dedicated restricted key was created and positively confirmed before
+launcher delivery, and revoked after completion. No scientific inputs were used.
+
+| Actual observation | Accepted result |
+| --- | --- |
+| Capture / worker outcome | Complete / valid completed diagnostic response |
+| Bounded read-only metadata verification | 15/15 PASS |
+| Request wire / expected echo identity | PASS / PASS |
+| Recorded transport delegations / provider dashboard requests | 1 / 1 |
+| Provider request ID / response identity agreement | Present / PASS |
+| Restricted principal, observed process containment, streams and cleanup | PASS |
+| Total observed time | 25.014198 seconds (9.219712 prelaunch; 15.794486 capture/cleanup) |
+| Provider-reported token usage | 98 input, 34 output; 132 total; zero reasoning/cached |
+| Provider dashboard spend | $0.00054 |
+
+The initial capture return's nonauthorizing `provider_qualified: false` flag
+was not treated as proof of failure or success. The subsequent hash-pinned
+metadata verifier and matching provider dashboard support the Owner-accepted
+actual provider PASS for this diagnostic only. The verifier did not read raw
+streams or response files, credentials, or invoke the provider. The historical
+collector witness label is not a claim that this actual diagnostic was mocked.
+Local containment evidence and one dashboard request do not establish remote
+exactly-once semantics or generalized reliability. The dedicated key and
+Platform03 one-use authority are revoked/consumed; no further diagnostic is
+required or authorized by this milestone.
 
 ## 6. Financial findings
 
-The last confirmed available credits were $5.00, automatic recharge off, with
-organization/project limits of $5 and a Fresh02 key-specific $1 limit. No
-additional funding was authorized. Original account and Fresh02 key spending
-displays showed $0.00; final billing reconciliation remains outstanding. The
-Fresh02 key was revoked. The prospective diagnostic estimate was approximately
-$0.011; the stated output component bound was $0.01024 under the prior pricing
-assumptions. Actual billed input/usage and an absolute invoice ceiling were not
-established. Neither offline experiment reached provider invocation; no additional
-API expense arose from the experimental path within its demonstrated scope.
-Spending settings do not substitute for submission controls.
+Before Platform03 the Owner confirmed $5.00 credits, automatic recharge off,
+and enforced organization/project $5 limits. The dedicated key had a configured
+$1 hard limit and one-day expiry. The key is revoked. The original and Fresh02
+account displays showed $0.00; the subsequent project dashboard for November 28
+through December 4 displayed one request, 132 tokens and $0.00054 spend, matching
+the Platform03 metadata. This reconciles the reported diagnostic expenditure,
+not an independently audited invoice or provider retention record. The measured
+cost was below the prior approximately $0.011 estimate (whose output component
+bound was $0.01024 under historical pricing assumptions). The calculated remaining
+credit balance is $4.99946 assuming no other charges; not a fresh balance read.
+No additional funding is authorized. Offline experimentation incurred no API
+expense within its demonstrated scope. Spending settings do not substitute for
+submission controls and are not absolute invoice ceilings.
 
 The historical prospective scientific candidate was estimated at $0.4056225 per
 unit centrally, with a conditional $0.70–$1.00 range under stated assumptions.
@@ -259,7 +323,7 @@ estimate was provisional. No extrapolation creates funding or execution authorit
 
 ## 7. Scientific boundary and future use
 
-Even a successful nonscientific diagnostic would not establish scientific
+The successful nonscientific Platform03 diagnostic does not establish scientific
 compatibility. Current P4 applicability, external data/retention treatment,
 complete 53-member metadata and permitted transport, exact successor bindings,
 case-specific publication supplement, scientific release admission and separate
@@ -269,9 +333,14 @@ cannot be replaced or reused by assumption. The typed case's ordinal1 is
 permanently reserved and nonreusable; at the accepted cutoff sequence0/U0012
 PENDING and unclaimed journal remain unchanged. Gate 0C and Attempt 12 remain
 not authorized; U0013 is prohibited. No protected access, scientific retry
-relaxation or methodology change follows from closure. C6 completion, fixed42,
-GOV-DEC-0018 and C7–C15 entry requirements remain unchanged. A different operating
-approach would need separate scientific-equivalence and authority assessment.
+relaxation or methodology change follows from this milestone. C6 completion,
+fixed42, GOV-DEC-0018 and C7–C15 entry requirements remain unchanged. Post-C6
+Alpaca work is deferred. The Owner's immediate objective is to complete the
+minimum remaining original U0012 prerequisites, then obtain applicable authority,
+execute and validate U0012, and measure actual scientific cost and performance.
+The diagnostic cost is not the cost of a scientific unit and does not establish
+scientific workload affordability. No further provider qualification or
+alternative methodology assessment is required by this accepted diagnostic.
 
 ## 8. Evidence provenance and limits
 
@@ -283,11 +352,17 @@ preparation, along with available Fresh02 installation, preflight and invocation
 receipt archives. Actual diagnostic capture bodies remain Owner-private; the
 reported classifications and bounded hash checks are not direct MANAGING host
 attestation. Neither private storage of all underlying artifacts nor independent
-backup has been verified. The later experimental setup evidence consists of
-Owner-reported terminal stops and bounded environment readback, authenticated
-nonprotected harness files and the final accepted Owner/ADMIN decisions.
-No completed experiment result is claimed. No protected body, credential, account identifier,
-private path or raw actual receipt is published in this report.
+backup has been verified. The historical experimental setup evidence consists of Owner-reported terminal
+stops and bounded environment readback, authenticated harness files and accepted
+decisions. Subsequent evidence comprises the Owner-returned A/B terminal result,
+accepted Platform03 artifact/targeted checks, authenticated installation,
+preflight and publication receipts, the returned hash-pinned capture-verifier
+output, revocation and project analytics screenshots, and Owner acceptance.
+The saved A/B and underlying actual capture-receipt bytes were not uploaded for
+independent MANAGING authentication; the accepted findings rely on those bounded
+Owner-local results. No live custody or independent backup is asserted. No
+protected body, credential, account identifier, private path or raw actual
+receipt is published in this report.
 
 See the [Source Evidence Locator](../workflows/source_evidence_locator.md#accepted-direct-responses-engineering-evidence)
 for accepted nonprotected engineering identities and the
