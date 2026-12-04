@@ -98,6 +98,7 @@ and authorization state.
 - [Data Architecture Overview](docs/architecture/data_architecture_overview.md) — logical research-data flow, engineering rationale, and implementation maturity.
 - [Engineering Reliability Retrospective](docs/case_studies/batch0004_execution_reliability_retrospective.md) — execution integrity, failure investigation, regression verification, and engineering lessons learned.
 - [Automation Reliability Engineering Reference](docs/workflows/automation_reliability_engineering_reference.md) — established engineering philosophy, reusable assessment methodology, and bounded NONPRODUCTION results.
+- [Provider Transition and Qualification Report](docs/reports/direct_responses_provider_transition_and_qualification.md) — Provider architecture assessment, reliability qualification, controlled failure analysis, and engineering trade-offs.
 
 Files and reference maps do not independently authorize execution.
 
