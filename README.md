@@ -13,20 +13,12 @@ deployment under separate authorization.
 
 ## Platform milestones
 
-The platform has achieved the following scientific and engineering milestones, 
-supported by documented validation:
+The platform has achieved the following scientific and engineering milestones, supported by documented validation:
 
-- **Research data contract:** The C6 model-family-neutral dataset specification
-  was reviewed and frozen for future separately authorized research.
-- **Experimental universe:** A 42-security primary universe was selected,
-  characterized, and frozen under a predeclared protocol. The available
-  formation-population limitations remain recorded.
-- **Reliability engineering:** The Batch0004 workflow implements deterministic 25-record
-  processing units, checkpoint and provenance controls, replay safeguards, and fail-closed execution behavior.
-- **Verification and transparency:** Focused NONPRODUCTION qualification and
-  accepted engineering reviews document both demonstrated controls and
-  unresolved execution limitations, without treating a stopped attempt as
-  scientific success.
+- **Research data contract:** The C6 model-family-neutral dataset specification was reviewed and frozen for future separately authorized research.
+- **Experimental universe:** A 42-security primary universe was selected, characterized, and frozen under a predeclared protocol. The available formation-population limitations remain recorded.
+- **Reliability engineering:** The Batch0004 workflow implements deterministic 25-record processing units, checkpoint and provenance controls, replay safeguards, and fail-closed execution behavior.
+- **Provider integration and verification:** Successfully qualified the OpenAI Responses API integration through targeted compatibility engineering, controlled regression testing, and an authenticated single-request diagnostic with verified process containment and financial reconciliation. Full scientific workload acceptance remains pending.
 
 ## Research program
 
