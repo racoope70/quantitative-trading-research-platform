@@ -1041,6 +1041,10 @@ See the [technical completion report](../reports/automation_reliability_engineer
 
 Native engineering closed at the proportionality boundary. Direct Responses bounded engineering and actual diagnostic operating preparation were accepted within their demonstrated limits. Original D01 ended in authentication rejection with a MANAGING prerequisite-verification failure; the corrected procedure was applied during Fresh02, which ended in an unexpected-descendant controlled stop. Both subsequent offline experimental harnesses stopped at environment validation; neither A/B branch ran. The Owner accepted final compatibility disposition B under the stopping rule and discontinued the current qualification effort. See the [consolidated technical report](../reports/direct_responses_provider_transition_and_qualification.md) for scope, distinct outcomes and limitations. Authenticated provider qualification and scientific operating compatibility were not established. This historical milestone grants no authority.
 
+### Accepted Platform03 actual NONPRODUCTION provider qualification — 2026-12-04
+
+Subsequent Owner-authorized offline A/B comparison reproduced SDK platform subprocess behavior and eliminated it with explicit platform binding while preserving the measured request and headers. Targeted Platform03 correction, actual installation/readback, preflight, one bounded actual provider diagnostic and 15/15 metadata verification passed within their stated scopes. The Owner accepted the diagnostic and financial reconciliation: one dashboard request, 132 tokens, $0.00054, and 25.014198 seconds observed locally. The [consolidated technical report](../reports/direct_responses_provider_transition_and_qualification.md) records the historical stops, limits and remaining scientific prerequisites. This milestone is not scientific acceptance, REAL admission, a current-state tracker or authorization; consult PROJECT_CONTEXT.md and applicable Owner decisions.
+
 ## 13. Accepted scientific evidence registry
 
 ```text
