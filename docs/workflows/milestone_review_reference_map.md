@@ -1037,6 +1037,10 @@ The subsequent consolidated operating automation and positive execution/proof en
 
 See the [technical completion report](../reports/automation_reliability_engineering_v1_completion.md#accepted-operation-e-recovery-and-successor78-deployment--2026-11-29) and [source evidence locator](source_evidence_locator.md#accepted-operation-e-and-successor78-evidence) for evidence and exact limits. The historical engineering records above remain unchanged. These earlier milestones did not themselves establish F/G/H. Subsequent accepted Stage3 material reconciliation, permanent reservation, current P4 and independent genesis/attestation closed F/G/H on 2026-11-30. Provider qualification remains held; neither these milestones nor this map establish Gate 0C, REAL execution or scientific acceptance. This map supplies no authorization or active-work tracking; consult PROJECT_CONTEXT.md and applicable Owner decisions.
 
+### Direct Responses provider transition and qualification closure — 2026-12-03
+
+Native engineering closed at the proportionality boundary. Direct Responses bounded engineering and actual diagnostic operating preparation were accepted within their demonstrated limits. Original D01 ended in authentication rejection with a MANAGING prerequisite-verification failure; the corrected procedure was applied during Fresh02, which ended in an unexpected-descendant controlled stop. Both subsequent offline experimental harnesses stopped at environment validation; neither A/B branch ran. The Owner accepted final compatibility disposition B under the stopping rule and discontinued the current qualification effort. See the [consolidated technical report](../reports/direct_responses_provider_transition_and_qualification.md) for scope, distinct outcomes and limitations. Authenticated provider qualification and scientific operating compatibility were not established. This historical milestone grants no authority.
+
 ## 13. Accepted scientific evidence registry
 
 ```text
