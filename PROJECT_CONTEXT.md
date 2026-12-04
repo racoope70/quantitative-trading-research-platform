@@ -628,6 +628,10 @@ The typed-domain policy remains effective within its exact prospective scope; hi
 
 See the [accepted operating evidence and limitations](docs/reports/automation_reliability_engineering_v1_completion.md#accepted-operation-e-recovery-and-successor78-deployment--2026-11-29) and [source evidence locator](docs/workflows/source_evidence_locator.md#accepted-operation-e-and-successor78-evidence).
 
+### Batch0004 / Primary S05 / U0012 provider qualification closure (2026-12-03)
+
+The preceding Native-provider review is historical. Native engineering and the current Direct Responses provider-qualification effort are closed at their accepted proportionality boundaries. Bounded NONPRODUCTION engineering and actual diagnostic preparation are accepted within their demonstrated limits; authenticated provider qualification and scientific operating compatibility remain unestablished. The Owner accepted final compatibility disposition B (cause unresolved within authorized scope) after both bounded offline experimental harnesses stopped during environment validation without executing either A/B branch. Both diagnostic sessions are closed and nonreusable. No additional experiment, compatibility investigation, diagnostic, provider invocation, protected scientific access, scientific execution, Gate 0C or Attempt 12 is authorized; U0013 remains prohibited. All existing scientific identities, lifecycle and authorization boundaries remain unchanged. See the [nonauthorizing provider transition and qualification report](docs/reports/direct_responses_provider_transition_and_qualification.md).
+
 ## 4. Authoritative material-decision pointers
 
 C5 completion and closure are recorded in:

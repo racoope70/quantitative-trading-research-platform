@@ -153,6 +153,31 @@ The following logical identities index the accepted H correction sequence and th
 
 MANAGING authenticated these four uploaded archives and their manifest records in this review. Final H command output and private actual receipt identities are retained separately. The final H readback schema is `QTRP_PRE_PROVIDER_OPERATING_READBACK_V1`. The provider archive includes `inputs/EXACT_REMAINING_PROVIDER_REQUIREMENTS.json`, `inputs/PROVIDER_READINESS_AND_EXACT_INPUTS.json`, `inputs/D01_ONE_SHOT_ACTUAL_QUALIFICATION_NONAPPLIED.json`, `inputs/provider_launch_control_v1.py` and `proposal/MINIMUM_MATERIAL_DECISION_NONAPPLIED.json`. The latter is a proposal only. The positive execution/proof archive above retains the existing adapter and proof path; neither this index nor those artifacts independently authorize native dispatch. No private paths, current case receipt hashes or credentials are published here.
 
+## Accepted Direct Responses engineering evidence
+
+These logical engineering identities describe accepted preparation and bounded NONPRODUCTION qualification, not actual host custody or active authority.
+
+| Logical archive filename | SHA-256 | Members |
+| --- | --- | ---: |
+| `QTRP_FINAL_DIRECT_RESPONSES_LIVE_SPECIALIZATION_AND_OPERATING_PREPARATION_V1_EVIDENCE.zip` | `f248a888bb1e17c089dcac6ab6ede57140a3ef2f550b99861351c7e8a5279523` | 10,293 |
+| `QTRP_D01_FRESH02_NONAPPLIED_CANDIDATE.zip` | `a6edbe113ffc926416cabdecfd4ea05cad229eaf37fb6a163d1722a4d92cd9b3` | 2,480 |
+
+| Prepared engineering release | SHA-256 |
+| --- | --- |
+| Original Direct Responses release | `5b7077b3d244885f35c0fdb628a3aca576d87bdd1b36622484882058034eb2ef` |
+| Fresh02 diagnostic-only derivative | `ed2b8aa74d97607cc1d4d0a3d5dd2e2bb16000d3137ed2eb09fbf613e18912a1` |
+
+MANAGING reauthenticated both archive identities and ZIP integrity. See the [provider transition and qualification report](../reports/direct_responses_provider_transition_and_qualification.md) for distinct operating outcomes and evidence limitations. Actual host receipts and capture evidence remain private; no current custody, backup, provider qualification or scientific authorization is established by this index.
+
+### Retained offline experimental harness identities (not qualified)
+
+| Logical script filename | SHA-256 |
+| --- | --- |
+| `QTRP_D01_PLATFORM_AB_OFFLINE_OWNER.py` | `289ceca6bdef03316ae254e86b5995a2ba87bea255332186a3829ba084624f63` |
+| `QTRP_D01_PLATFORM_AB_OFFLINE_OWNER_ENV_CORRECTED.py` | `8599f3b69d5096e631626e37a3e349e275c8aca31ad7c5a12d9f1dc348285334` |
+
+Both identities were reauthenticated; the correction changed one environment-binding line only. Both harnesses stopped at environment validation before either A/B condition ran. These are preparation and negative setup evidence, not compatibility qualification, execution permission or live custody evidence.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
