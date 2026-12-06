@@ -314,12 +314,13 @@ guidance and sequencing reference material.
 
 | Role | Responsibility |
 | --- | --- |
-| OWNER | Final authority for material decisions, allocation issuance, privileged authorization and REAL execution. |
-| MANAGING | ChatGPT technical coordinator, independent reviewer, acceptance reviewer and escalation point. |
-| MAIN_ENGINEER | Codex; implements and corrects routine technical work within the current exact authorization and returns to MANAGING. |
+| OWNER | Final authority for material scientific, technical, architectural, governance and financial decisions, allocation issuance, credential actions, privileged authorization and REAL execution. |
+| MANAGING | Primary technical coordinator, objective-continuity custodian and technical reviewer; performs or coordinates authorized work, verifies evidence and escalates material decisions. |
+| CODEX | Primary implementation and integrated testing environment; uses a persistent permitted nonprotected workspace where feasible and returns to MANAGING. |
+| MAIN | Optional dedicated technical context for substantial assignments that benefit from it; not a mandatory intermediary. |
+| ADMIN | Independent material scientific, architectural and governance reviewer; not an additional routine approval layer. |
 
-No separate MAIN ChatGPT handoff is required. Repository review, scientific
-independence, evidence integrity and authorization controls remain effective.
+The Owner adopted this simplified operating approach on 2026-12-05 under MANAGING V4. Earlier dated records using MAIN_ENGINEER describe Codex's historical role, not a mandatory separate MAIN chat. Technical review does not substitute for independent material review or scientific acceptance. Adoption does not establish actual workspace qualification, native compatibility, custody implementation or measured operational improvements. Original U0012 remains the controlling scientific objective. Repository review, scientific independence, evidence integrity, financial and authorization safeguards remain effective. See [standing Codex instructions](AGENTS.md) and the [engineering reference](docs/workflows/automation_reliability_engineering_reference.md) for operating guidance. This description grants no new authority.
 
 ## 3. Current lifecycle and authorization state
 
