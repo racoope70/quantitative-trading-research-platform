@@ -181,6 +181,24 @@ MANAGING reauthenticated the historical archive identities and ZIP integrity, an
 
 The first two harnesses retain their negative setup findings: neither A/B condition ran. The separately authorized normalized harness produced the accepted offline A/B result reported on 2026-12-04. These logical identities are not active execution permission, live custody, or independent backup evidence. Platform03 actual qualification and its limits are recorded in the linked report, not established by this index.
 
+### Original U0012 scientific successor engineering identities (2026-12-05)
+
+Owner-accepted prepared release identities (not a current custody or authority record):
+
+| Release | SHA-256 | Reviewed installation manifest SHA-256 |
+| --- | --- | --- |
+| V2 | `347780034b7bc68d1b99d9da09d25490159db7022a70a92ed68cea356fc6b1cf` | `b04237bbbeda44e67533ca39b555f43913d439e36503c68286e6df9f740fe41c` |
+| V3 | `630acfd11cc2c0c214ac5f53215667381165e5279ccb3399a5c0c9c30b0119cb` | `bfcf40f003d7fd083baeb1f37908bc3625fba12aea85db565eef387023623993` |
+| V4 | `daa606df32391b5034186adcea97d772a03a1e5e8cdbd80b50d8f6cd17cf7e15` | `ebf45ba53503d03b6b58950a2de0e24ea8fffec9f06d36df00523041cc3da0a5` |
+| V5 | `540a6fe5e60ad81e12cf6b424484324d4c8109999671797a6f5d63581579ddb2` | `d3dbeaf53d5b238b40cab0d578c32086bc56a7ed78474e2eb193459e8505e5be` |
+| V6 | `df496997d8b7eab28ab233b36c5ff9292e69cbfa214639f7aca1a8e324419e47` | `7f97a842acbcdf62781ea166592e5a17c65bc7b29108323e033688ef24c5a786` |
+| V7 | `1793ff10d192d080a719951ae85874db7fb5702103d2a56ed3d992040e8a002a` | `71714109fb51b25d33faaacd3067cbc97650b32644739f4f74fb59db36458e4f` |
+
+Original Source78 revision: `f4f51f282d2df196951addc903303760e4e171e3254e2b79742774214bc96fc7`.
+Original authenticated 35-name origin map: `7a2e86bdde2f6d85da26178f00bbbdcdca790cb56d4342dfecfadb12e3375301`.
+
+The V2–V7 review packages contain private material; their archive identities and actual host evidence remain in existing Owner-private custody records, not this public index. See the [technical report](../reports/direct_responses_provider_transition_and_qualification.md#9-interim-original-u0012-scientific-operating-preparation--2026-12-05) for distinct preparation and actual operating results and limitations. None of these identities establishes actual scientific compatibility, acceptance, or access authority.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
