@@ -1045,6 +1045,14 @@ Native engineering closed at the proportionality boundary. Direct Responses boun
 
 Subsequent Owner-authorized offline A/B comparison reproduced SDK platform subprocess behavior and eliminated it with explicit platform binding while preserving the measured request and headers. Targeted Platform03 correction, actual installation/readback, preflight, one bounded actual provider diagnostic and 15/15 metadata verification passed within their stated scopes. The Owner accepted the diagnostic and financial reconciliation: one dashboard request, 132 tokens, $0.00054, and 25.014198 seconds observed locally. The [consolidated technical report](../reports/direct_responses_provider_transition_and_qualification.md) records the historical stops, limits and remaining scientific prerequisites. This milestone is not scientific acceptance, REAL admission, a current-state tracker or authorization; consult PROJECT_CONTEXT.md and applicable Owner decisions.
 
+### Original U0012 local preparation engineering milestone — 2026-12-05
+
+Owner-accepted V2–V5 targeted engineering corrections and bounded local preparation preserve the original scientific objective. V2 installation, V3 replacement, and V4 replacement/namespace readbacks passed; the V5 return reports installation/readback, 56-object transport and original-frame verification before the runtime dependency-origin stop. The [consolidated technical report](../reports/direct_responses_provider_transition_and_qualification.md#9-interim-original-u0012-scientific-operating-preparation--2026-12-05) records the distinct historical failures, retired local authorizations, provisional V5 evidence boundary and later proportionality inputs. The V5 Terminal reconciliation and metadata completion remain pending at this cutoff. This is historical engineering navigation, not an accepted scientific evidence registry entry or authority.
+
+### Original U0012 V7 preparation and Attempt12 operating return — 2026-12-05
+
+Actual V7 metadata preparation and independent readback passed. Subsequent final admission and one-use consumption passed before a controlled invocation/acceptance stop. See [technical report section 10](../reports/direct_responses_provider_transition_and_qualification.md#10-v6v7-completion-and-attempt12-controlled-stop--2026-12-05) for distinct V6/V7 outcomes, final admission boundaries, subsequent bounded outcome reconciliation (RESERVED/CONSUMED, no recoverable response identified, no incremental recorded provider usage) and operational proportionality evidence. The Owner closed Attempt12 within the demonstrated evidence scope; the subsequent engineering transition is nonproduction and does not authorize another attempt. This is historical navigation, not scientific acceptance or authority.
+
 ## 13. Accepted scientific evidence registry
 
 ```text

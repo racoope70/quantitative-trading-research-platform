@@ -1,6 +1,6 @@
 # Direct Responses provider transition and qualification
 
-Evidence cutoff: 2026-12-04. Nonauthorizing technical report. The 2026-12-03
+Evidence cutoff: 2026-12-05. Nonauthorizing technical report. The 2026-12-03
 Owner-accepted compatibility disposition B and stopping decision are retained
 as historical evidence. Subsequent narrowly authorized corrective work produced
 an Owner-accepted actual NONPRODUCTION provider diagnostic PASS (Platform03).
@@ -370,3 +370,210 @@ for accepted nonprotected engineering identities and the
 for historical infrastructure. Consult [Project Context](../../PROJECT_CONTEXT.md)
 for controlling broad lifecycle and authorization state. This report grants no
 access, execution, publication, spending or scientific authority.
+
+## 9. Interim original U0012 scientific operating preparation — 2026-12-05
+
+This dated engineering evidence return extends, rather than reopens, the accepted
+Platform03 actual NONPRODUCTION qualification. Its one request, 132 tokens,
+$0.00054 and 25.014198 seconds remain the accepted diagnostic measurements,
+not a scientific workload cost estimate. No additional provider qualification
+or new spending is established. Dedicated diagnostic authority is consumed and
+nonreusable. The same original U0012 objective remains controlling.
+
+### Source lineage, scope and authorization boundaries
+
+The Owner accepted the bounded source-attribution reconciliation with limitations:
+25/25 positions 1776–1800 attributed by historical canonical/effective domain
+metadata to Nasdaq Trader. Ambiguous source classification remained 25/25;
+this did not establish contractual permission or a definitive fair-use finding.
+No new license requirement was established solely by the transport transition.
+Any external transmission requires a permitted-use basis and resolution of any
+material remaining legal restriction. Standard provider retention was accepted
+conditionally on source permissions; no special retention exemption or new
+external-transmission permission is established. No external scientific
+transmission has occurred in this preparation. The attribution classification is
+an accepted Owner-reported metadata result, not a fresh ledger examination.
+
+The original Source78, Original275 and Source64 identities, case, original
+embedded P4, checkpoint lineage, scientific methodology, validator semantics
+and reserved ordinal1 are retained. The 56-object inventory reconciled 25
+body/header pairs and three further inline members (semantic rules, reason
+precedence, neutral ordered index), plus three local-only validator references.
+The obsolete Native neutral manifest is not a 54th provider member. Inventory
+V2 checked metadata and expected hashes, not protected content hashes; it did
+not grant access. The later V5 transport receipt separately reports actual
+source/transport verification. Complete53 remains mandatory, with no provider
+submission of the three validator references. Native and Direct scientific
+equivalence is not established.
+
+### Targeted engineering history and observed host stops
+
+| Milestone | Finding and disposition |
+| --- | --- |
+| V1/V2 scientific successor | Qualified SDK platform binding and early host guard; V2 corrected generator P4 binding to the original embedded canonical declaration, not the enclosing file digest. Original state reproduced offline. Owner accepted V2; inert installation and independent readback passed (2,471 files, 184 directories). |
+| Inventory V1/V2 | Initial flat-name assumption rejected the historical nested names. Bounded metadata correction completed the 56-object inventory without opening protected leaves. |
+| V3 member-path correction | Three modules plus release descriptor replaced; 2,467 base files and 184 directories retained. Logical nested names retained in the wire/frame while physical staging uses authenticated leaf mapping. Actual replacement/readback passed. First local preparation stopped during original selector admission after four records were published; exact diagnostic rejection `SELECTION_DATA_PARSER_IN_ORIGIN_MAP`. |
+| V4 namespace correction | Six modules plus release descriptor corrected; exact 35-name original module-origin map reproduced, including accepted legacy aliases. Actual replacement/readback and original namespace checks passed. Eleven superseded files independently preserved; four V3 preparation records retired. Fresh V4 local authority published; precheck passed. Transport stopped on source-ancestor extended ACL with zero members staged. |
+| V5 ACL correction | Transport verifier and release descriptor only; existing binary Darwin ACL verifier retained, exact protective Downloads ACL accepted in its bounded scope and ten-directory preflight added. Specific sanitized rejection reporting added. Offline correction and integrated operating procedure accepted; no OS ACL modification authorized. |
+| V5 actual operating return | Returned receipts report independent historical verification of six files and ten stop receipts, preservation of the stopped empty directory without deletion, four V4 records retired, two-file replacement and independent readback. All 2,469 unaffected base files and 184 base directories preserved; original 35-name compatibility and precheck passed. Fresh records published. Transport and original frame receipts returned; metadata production then stopped on `REQUIRED_RUNTIME_MODULE_ORIGIN`. Final metadata/postcheck/final receipt absent. |
+
+V2, V3, V4 and V5 targeted offline verification reports record respectively
+26, 27, 42 and 51 checks; V4/V5 integrated procedure returns report 24 and 45
+additional offline checks. These counts reflect different test scopes and are
+not a combined scientific qualification. Nonapplied review packages retain
+proposal identity; Owner acceptance and actual host receipts separately establish
+which replacement was performed. V3/V4 receipt hashes were matched against
+Owner transcripts. The V5 return has been internally authenticated and checked
+against prior scope; matching the Owner's V5 Terminal transcript remains pending.
+It is not yet a final accepted preparation-completion determination.
+
+### Last returned operating boundary
+
+V5 transport receipt reports the exact ordered 56-object scope (53 inline,
+three local validator references), 1,901,410 total bytes. The frame receipt
+reports one reconstruction/readback of the original 81,952-byte frame with its
+exact expected identity. Namespace, precheck and frame receipts agree on the
+original state at sequence 0, PENDING, UNCLAIMED, not scientifically accepted.
+The metadata failure is a required runtime module-origin rejection; the
+`tiktoken_ext` namespace-package explanation is an offline-reproduced candidate,
+not a conclusively identified actual failing module. No metadata completion or
+final postcheck is established. No provider submission is reported by the returned
+receipts. The completed transport and frame are not to be recreated merely to
+resolve metadata admission. Preserve the stopped operation and require fresh
+bounded continuation authority for any resumed protected operation. No active
+scientific execution authority, Gate 0C, Attempt 12 or U0013 is established.
+
+### Operational proportionality evidence for the subsequent assessment
+
+Record the original diagnostic setup/authentication and containment stops,
+environment normalization and the later successful Platform03 measurement;
+then the nested-name mismatch, original selector namespace mismatch, protective
+ancestor ACL rejection and runtime dependency-origin rejection. The last three
+are distinct preparation stops, not provider inference failures. Narrow fixes
+and independent readbacks preserved scientific identity and prevented unsafe
+continuation. The same returns also show repeated Owner terminal procedures,
+privileged host setup, review/binding turnover, archive transfers, diagnostic
+handoffs and a test coverage gap between modeled and actual macOS behavior.
+File-download/extraction friction was operational overhead, not a scientific
+failure. Elapsed human engineering/Owner intervention time and a complete
+intervention count have not been measured; do not infer them from the diagnostic
+wall-clock measurement. After actual U0012 acceptance, assess scientific cost,
+end-to-end elapsed time, failure/recovery burden and scalability of the existing
+workflow before any broader continuation or simplification decision. This is
+not a new roadmap, assessment prerequisite, funding authority or instruction to
+abandon U0012. No additional repeat investigation is required by this report.
+
+Exact private receipt identities, historical authority references and custody
+locations are retained separately; no live host attestation or independent
+backup is claimed by this public report. See the existing source locator and
+milestone reference map. At the V5 cutoff, the pending metadata correction was not blocked by
+this documentation proposal. Subsequent evidence follows.
+
+## 10. V6–V7 completion and Attempt12 controlled stop — 2026-12-05
+
+The V5 transport and original frame were retained; returned V5 individual receipts
+matched the archive according to the accepted reconciliation. The matching Terminal
+transcript remained unavailable and was not made a prerequisite. V6 corrected the
+shared dependency-origin verifier for the exact namespace package and added integrated
+preflight. Its actual installation passed, the old metadata intent was found and
+retired, and the new operation stopped at PREFLIGHT_NAMESPACE_SPEC. V7 corrected
+duplicate authenticated import-path insertion rather than weakening origin checks.
+The actual V7 installation, metadata producer and independent metadata/state readback
+passed within the returned receipt scope; 2,471 base files, 53 inline members, three
+local validator references, original frame and sequence-0 PENDING/UNCLAIMED state
+were preserved. No behavioral equivalence with the original Native mechanism is claimed.
+
+Local input profile: 58,515 proxy tokens, 229,647 inline bytes, 243,642 wire bytes;
+50,000 total output-token allowance includes reasoning. Provider qualification is
+historical and distinct from actual scientific readiness. The Owner accepted the
+bounded private inference research-use rationale with disclosed residual legal
+uncertainty; the notice assessment authenticated 50 files but detected no specified
+copyright citation or permission section. This is not a finding of express source
+permission or established notice compliance. Prior standard API conditions and
+financial readiness were accepted; $1 was a planning allowance, not an invoice cap.
+
+Final Owner authority for Gate 0C, one-use Attempt12 and conditional Policy B
+acceptance was issued. Final native admission freshness passed (17.983 s reported),
+root and restricted startup probes passed (6.254 s and 8.793 s reported), and the
+conditional timing gate allowed temporary credential entry. Four runtime and seven
+case records were published. The one-use admission receipt reports a durable claim
+and consumption with zero submissions at that boundary. The coordinator subsequently
+returned OWNED_INVOCATION_OR_ACCEPTANCE_STOP and UNKNOWN__RECONCILE_NO_RETRY.
+No scientific acceptance, final checkpoint state, request count after admission,
+response status or actual incremental expenditure is established by that return.
+The key was ordered revoked; confirmation and usage reconciliation remain pending.
+No reuse of Attempt12 authority, further invocation, automatic retry or U0013.
+
+The stop label combines parent return-code, stderr and receipt-schema rejection;
+the coordinator did not retain its underlying parent stderr. The resulting gap
+prevents attribution to a particular failure without preserved local evidence.
+Owner authorized a bounded read-only outcome reconciliation with scientific evidence
+isolation: operational metadata, sanitized codes, lengths, custody, cryptographic
+identities, account usage and checkpoint metadata only. Existing protected artifacts
+remain in restricted local custody; no content inspection, transfer, validation or
+recovery is authorized. A potentially recoverable response is not an accepted result.
+
+Operational proportionality: V6/V7 stops, duplicate import-path interaction,
+the launcher-only Darwin socket pathname compatibility adaptation, actual timing
+gates and final consumed-admission stop are additional evidence of integration and
+handoff burden. Prior modeled tests were not end-to-end native Mac qualification.
+The recorded probe durations are individual observations, not cumulative engineering
+or scientific latency. The unknown outcome requires evidence reconciliation before
+any recovery/engineering recommendation; do not default to another replacement or
+attempt. Preserve original U0012 as objective. After disposition, assess the
+simplified Codex-centered workflow using actual operational evidence and material
+scientific safeguards, without claiming measured total human effort or scalability.
+This update is nonauthorizing and does not create a new governance document.
+
+### Attempt12 actual bounded outcome reconciliation (2026-12-05)
+
+The subsequent isolated read-only return verified 11/11 published binding hashes,
+the original marker/genesis and consumed journal. Checkpoint chain verification
+passed at sequence 1, RESERVED, terminal NONE, scientific_accepted false, with
+no partial head observed. This supersedes the earlier unknown-checkpoint status.
+The retained parent capture was REJECTED_FAIL_CLOSED, DRAIN_DEADLINE, exit -9,
+cleanup complete, streams not completely drained; both captured streams were
+zero bytes and their hashes matched. The protected worker intent existed;
+response chunks numbered zero, worker evidence and root capture commitment were
+absent. No locally recoverable response was identified. No scientific contents
+were parsed or exported, and no scientific validation was performed by diagnosis.
+The one-microsecond assigned capture window and recorded timing support a
+worker-readiness rejection before normal capture; the precise readiness predicate
+is not established. The observed prelaunch through cleanup duration was 31.020 s,
+not provider latency or a complete end-to-end elapsed-time measure.
+
+The Owner-returned QTRP analytics screenshot (Nov 30–Dec 6 range, observed
+Dec 5 at 19:26 local) displays one request, 132 tokens and $0.00054 total spend,
+exactly matching the accepted Platform03 diagnostic. Attempt12 incremental
+recorded requests, tokens and spend are zero at this observation. Combined with
+local evidence this strongly supports a pre-submission stop; reporting lag or
+unrecorded activity cannot be categorically excluded. Calculated remaining
+credit is $4.99946, not a new direct billing readback. Attempt12 key revocation
+was instructed but not confirmed by this screenshot.
+
+MANAGING recommendation: close the bounded technical diagnosis within this
+evidence scope; no response recovery is supported, no retry or automatic new
+replacement cycle. Retain the consumed authority and RESERVED checkpoint without
+mutation. The accumulated preparation, privileged procedures, compatibility
+stops and failed actual execution support an operational proportionality review
+before any fresh execution proposal. A simplified Codex-centered workflow should
+be evaluated for fewer handoffs, native integration testing before one-use
+admission, and preservation of scientific isolation and independent acceptance.
+No migration, new execution, funding or repository mutation is authorized here.
+No measured cumulative human effort or actual scientific unit cost is established.
+The original U0012 objective remains open, not scientifically accepted.
+
+### Owner disposition and engineering transition (2026-12-05)
+
+The Owner accepted the bounded reconciliation and closed Attempt12 as an
+unsuccessful operating attempt without scientific acceptance. Sequence 1
+RESERVED, the consumed authority and all original restricted evidence are
+preserved without mutation or scientific-content inspection. No response
+recovery is supported by the observed evidence; dashboard reporting limits
+and the unknown exact readiness predicate remain explicit. The Owner directed
+a proportionate transition toward consolidated Codex-centered NONPRODUCTION
+engineering in an isolated nonprotected workspace, with production-representative
+native integration tests, complete synthetic execution, safe failure reporting
+and reduced manual handoffs. This is not authority for V8, Attempt13, protected
+access, a new credential, provider invocation, spending, checkpoint mutation
+or REAL execution. Original U0012 remains the controlling objective.
