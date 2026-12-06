@@ -1053,6 +1053,10 @@ Owner-accepted V2–V5 targeted engineering corrections and bounded local prepar
 
 Actual V7 metadata preparation and independent readback passed. Subsequent final admission and one-use consumption passed before a controlled invocation/acceptance stop. See [technical report section 10](../reports/direct_responses_provider_transition_and_qualification.md#10-v6v7-completion-and-attempt12-controlled-stop--2026-12-05) for distinct V6/V7 outcomes, final admission boundaries, subsequent bounded outcome reconciliation (RESERVED/CONSUMED, no recoverable response identified, no incremental recorded provider usage) and operational proportionality evidence. The Owner closed Attempt12 within the demonstrated evidence scope; the subsequent engineering transition is nonproduction and does not authorize another attempt. This is historical navigation, not scientific acceptance or authority.
 
+### Owner-adopted simplified operating architecture — 2026-12-05
+
+The Owner adopted MANAGING V4's simplified operating approach for original U0012 and sustainable engineering operations. See the [operating roles](../../PROJECT_CONTEXT.md#operating-roles), [standing Codex instructions](../../AGENTS.md) and [engineering reference](automation_reliability_engineering_reference.md) for current guidance. Direct MANAGING–Codex coordination, optional MAIN and independent material ADMIN review preserve OWNER final authority. This is an operating decision, not evidence of actual persistent workspace qualification, native integrated testing, custody implementation, scientific acceptance or measured efficiency gains. Historical operating milestones and scientific gates remain unchanged. This entry is nonauthorizing and not a work tracker.
+
 ## 13. Accepted scientific evidence registry
 
 ```text
