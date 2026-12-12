@@ -1057,6 +1057,10 @@ Actual V7 metadata preparation and independent readback passed. Subsequent final
 
 The Owner adopted MANAGING V4's simplified operating approach for original U0012 and sustainable engineering operations. See the [operating roles](../../PROJECT_CONTEXT.md#operating-roles), [standing Codex instructions](../../AGENTS.md) and [engineering reference](automation_reliability_engineering_reference.md) for current guidance. Direct MANAGING–Codex coordination, optional MAIN and independent material ADMIN review preserve OWNER final authority. This is an operating decision, not evidence of actual persistent workspace qualification, native integrated testing, custody implementation, scientific acceptance or measured efficiency gains. Historical operating milestones and scientific gates remain unchanged. This entry is nonauthorizing and not a work tracker.
 
+### Original U0012 operating contract simplification and derivative milestone — 2026-12-11
+
+See [technical report section 11](../reports/direct_responses_provider_transition_and_qualification.md#11-original-u0012-engineering-progress-and-operating-contract-simplification--2026-12-11) for the Owner's material policy decision, Candidate A/M1–M3/Q1–Q3 engineering, bounded operating failures, simplified derivative and evidence limits. See the [source locator](source_evidence_locator.md#accepted-original-u0012-operating-derivative-2026-12-11) for safe source identities. This milestone is NONPRODUCTION engineering evidence, not a scientific registry entry, native physical qualification, release, or authority. Current lifecycle status remains in Project Context.
+
 ## 13. Accepted scientific evidence registry
 
 ```text
