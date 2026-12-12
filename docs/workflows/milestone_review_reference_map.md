@@ -1061,6 +1061,10 @@ The Owner adopted MANAGING V4's simplified operating approach for original U0012
 
 See [technical report section 11](../reports/direct_responses_provider_transition_and_qualification.md#11-original-u0012-engineering-progress-and-operating-contract-simplification--2026-12-11) for the Owner's material policy decision, Candidate A/M1–M3/Q1–Q3 engineering, bounded operating failures, simplified derivative and evidence limits. See the [source locator](source_evidence_locator.md#accepted-original-u0012-operating-derivative-2026-12-11) for safe source identities. This milestone is NONPRODUCTION engineering evidence, not a scientific registry entry, native physical qualification, release, or authority. Current lifecycle status remains in Project Context.
 
+### Original U0012 native physical confirmation — 2026-12-12
+
+See [technical report section 12](../reports/direct_responses_provider_transition_and_qualification.md#12-original-u0012-native-physical-confirmation-and-hybrid-automation--2026-12-12) for the accepted fixed NONPRODUCTION physical confirmation, risk-based runtime-integrity lesson, human-in-the-loop operating approach and limits; see the [source locator](source_evidence_locator.md#accepted-original-u0012-native-physical-confirmation-2026-12-12) for safe source identities. The physical confirmation is closed within scope; it is not scientific acceptance, final UID502 scientific readback, an installed release or execution authority. Current lifecycle state remains in Project Context.
+
 ## 13. Accepted scientific evidence registry
 
 ```text

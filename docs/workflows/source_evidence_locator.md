@@ -209,6 +209,15 @@ The V2–V7 review packages contain private material; their archive identities a
 
 Source78 retains the original revision listed above. M1–M3 compatibility and Q1–Q3 focused qualification evidence, the derivative manifest and private preservation receipts remain in existing Owner-private evidence custody. See [the consolidated technical report](../reports/direct_responses_provider_transition_and_qualification.md#11-original-u0012-engineering-progress-and-operating-contract-simplification--2026-12-11) for applicability and limitations. These source identities are not a designated installable release, native execution qualification, current custody attestation, backup guarantee or access authority.
 
+## Accepted original U0012 native physical confirmation (2026-12-12)
+
+| Accepted disposable NONPRODUCTION source identity | SHA-256 |
+| --- | --- |
+| Effective-runtime correction, ten-artifact closure | `4afe9a1dc7926bc496a53260a57255d4ae0d90b0b7a63e40c103571370a70065` |
+| Fixed effective-resolution profile | `74c57e596ad79405bdc9321d325c9880e7244eea84d53650fd07d668c011c8b2` |
+
+The accepted physical evidence binds these sources to the fixed synthetic confirmation; the archive identity, capture and custody details remain in existing Owner-private evidence records. See [technical report section 12](../reports/direct_responses_provider_transition_and_qualification.md#12-original-u0012-native-physical-confirmation-and-hybrid-automation--2026-12-12) for the actual physical result and limitations. This is not an installable scientific release, current custody attestation, backup guarantee or access authority.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
