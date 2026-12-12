@@ -199,6 +199,16 @@ Original authenticated 35-name origin map: `7a2e86bdde2f6d85da26178f00bbbdcdca79
 
 The V2–V7 review packages contain private material; their archive identities and actual host evidence remain in existing Owner-private custody records, not this public index. See the [technical report](../reports/direct_responses_provider_transition_and_qualification.md#9-interim-original-u0012-scientific-operating-preparation--2026-12-05) for distinct preparation and actual operating results and limitations. None of these identities establishes actual scientific compatibility, acceptance, or access authority.
 
+## Accepted original U0012 operating derivative (2026-12-11)
+
+| Accepted nonoperative source identity | SHA-256 |
+| --- | --- |
+| Candidate A three-file change set | `ee9e2164f382bc87008bb434362e4862ffc2473cc1bf2337558d481195825b2b` |
+| Candidate A nonoperative release descriptor | `acfbde1ce08ecd0fbc4b0075b77a405709c7df66e3d283db11b336aecadd7228` |
+| Simplified operating derivative, ten-artifact closure | `b67bb3353459b2b7e50c2decea0d6f96e9cc65ad5bd5be2dac9814455811930f` |
+
+Source78 retains the original revision listed above. M1–M3 compatibility and Q1–Q3 focused qualification evidence, the derivative manifest and private preservation receipts remain in existing Owner-private evidence custody. See [the consolidated technical report](../reports/direct_responses_provider_transition_and_qualification.md#11-original-u0012-engineering-progress-and-operating-contract-simplification--2026-12-11) for applicability and limitations. These source identities are not a designated installable release, native execution qualification, current custody attestation, backup guarantee or access authority.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
