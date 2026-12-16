@@ -218,6 +218,15 @@ Source78 retains the original revision listed above. M1–M3 compatibility and Q
 
 The accepted physical evidence binds these sources to the fixed synthetic confirmation; the archive identity, capture and custody details remain in existing Owner-private evidence records. See [technical report section 12](../reports/direct_responses_provider_transition_and_qualification.md#12-original-u0012-native-physical-confirmation-and-hybrid-automation--2026-12-12) for the actual physical result and limitations. This is not an installable scientific release, current custody attestation, backup guarantee or access authority.
 
+## Accepted original U0012 functional qualification and handoff (2026-12-15)
+
+| Accepted NONPRODUCTION fixture-only source identity | SHA-256 |
+| --- | --- |
+| Integrated synthetic functional derivative | `84e5ad5b0bad21bf9af769c09f94c9f793d6fb174706f44f7e28aa87e0a863a6` |
+| Exclusive read-only capture-handoff derivative | `66b9d622494b38d47940251e5bdc03efcc2579db64edd99e6459537267fa049f` |
+
+The accepted functional evidence includes the joined invented-input/SDK-mock/acceptance/persistence/readback sequence and the separately qualified handoff correction under actual UID501. It does not establish root/dedicated-principal physical execution or current scientific UID502 compatibility. Source78 retains the accepted original revision listed above. The consolidated recovery, dedicated-principal and assembled native preparation, targeted custody correction, authoritative read-only preflight and blocked connectivity review, manifests, exact adoption evidence and private receipts remain in existing Owner-private records; the accepted custody correction and strict preflight are logically referenced in the report; their operative identities remain private. The Owner closed the current connectivity resolution within its demonstrated evidence scope; the current confirmation remains held and is not an accepted operating release. See [technical report section 13](../reports/direct_responses_provider_transition_and_qualification.md#13-original-u0012-integrated-functional-qualification-and-native-boundary-simplification--2026-12-15) for scope and limitations. These identities are not a live custody attestation, independent backup, installable release or authority.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
