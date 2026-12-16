@@ -1065,6 +1065,10 @@ See [technical report section 11](../reports/direct_responses_provider_transitio
 
 See [technical report section 12](../reports/direct_responses_provider_transition_and_qualification.md#12-original-u0012-native-physical-confirmation-and-hybrid-automation--2026-12-12) for the accepted fixed NONPRODUCTION physical confirmation, risk-based runtime-integrity lesson, human-in-the-loop operating approach and limits; see the [source locator](source_evidence_locator.md#accepted-original-u0012-native-physical-confirmation-2026-12-12) for safe source identities. The physical confirmation is closed within scope; it is not scientific acceptance, final UID502 scientific readback, an installed release or execution authority. Current lifecycle state remains in Project Context.
 
+### Original U0012 integrated functional qualification and native boundary simplification — 2026-12-15
+
+See [technical report section 13](../reports/direct_responses_provider_transition_and_qualification.md#13-original-u0012-integrated-functional-qualification-and-native-boundary-simplification--2026-12-15) for the consolidated recovery, fixture-only Darwin functional joins, Owner-adopted combined-evidence approach, exclusive capture-handoff correction and proportionate native/offline preparation, including the accepted targeted custody correction, early offline controlled stop, authoritative read-only preflight, bounded host metadata findings, accepted stopping decision and unresolved connectivity/monitoring prerequisites. See the [source locator](source_evidence_locator.md#accepted-original-u0012-functional-qualification-and-handoff-2026-12-15) for accepted public-safe source identities. This is historical NONPRODUCTION engineering navigation, not new scientific evidence, native physical acceptance, an operating release or authorization. Current lifecycle state remains in Project Context.
+
 ## 13. Accepted scientific evidence registry
 
 ```text
