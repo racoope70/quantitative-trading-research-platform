@@ -1069,6 +1069,11 @@ See [technical report section 12](../reports/direct_responses_provider_transitio
 
 See [technical report section 13](../reports/direct_responses_provider_transition_and_qualification.md#13-original-u0012-integrated-functional-qualification-and-native-boundary-simplification--2026-12-15) for the consolidated recovery, fixture-only Darwin functional joins, Owner-adopted combined-evidence approach, exclusive capture-handoff correction and proportionate native/offline preparation, including the accepted targeted custody correction, early offline controlled stop, authoritative read-only preflight, bounded host metadata findings, accepted stopping decision and unresolved connectivity/monitoring prerequisites. See the [source locator](source_evidence_locator.md#accepted-original-u0012-functional-qualification-and-handoff-2026-12-15) for accepted public-safe source identities. This is historical NONPRODUCTION engineering navigation, not new scientific evidence, native physical acceptance, an operating release or authorization. Current lifecycle state remains in Project Context.
 
+
+### Original U0012 qualified successor, publication and scientific recovery — 2026-12-26
+
+See [technical report section 14](../reports/direct_responses_provider_transition_and_qualification.md#14-original-u0012-qualified-successor-publication-and-scientific-recovery--2026-12-26) for accepted scoped native/functional qualification, both inert successor installations/readbacks, authenticated partial publication and eventual complete 21-record readback, the controlled scientific invocation stop and subsequent accepted metadata recovery. The original checkpoint and unused supplemental admission remain preserved; the occupied collector sink is nonreusable and no recoverable scientific result was identified. The [source locator](source_evidence_locator.md#accepted-original-u0012-qualified-successor-and-recovery-milestones-2026-12-26) records accepted evidence navigation and scope limits. The targeted capture/status correction remains NONPRODUCTION, not scientific acceptance or present execution authority. Current lifecycle status is in Project Context; this is historical navigation, not a scientific registry entry or work tracker.
+
 ## 13. Accepted scientific evidence registry
 
 ```text
