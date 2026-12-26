@@ -227,6 +227,15 @@ The accepted physical evidence binds these sources to the fixed synthetic confir
 
 The accepted functional evidence includes the joined invented-input/SDK-mock/acceptance/persistence/readback sequence and the separately qualified handoff correction under actual UID501. It does not establish root/dedicated-principal physical execution or current scientific UID502 compatibility. Source78 retains the accepted original revision listed above. The consolidated recovery, dedicated-principal and assembled native preparation, targeted custody correction, authoritative read-only preflight and blocked connectivity review, manifests, exact adoption evidence and private receipts remain in existing Owner-private records; the accepted custody correction and strict preflight are logically referenced in the report; their operative identities remain private. The Owner closed the current connectivity resolution within its demonstrated evidence scope; the current confirmation remains held and is not an accepted operating release. See [technical report section 13](../reports/direct_responses_provider_transition_and_qualification.md#13-original-u0012-integrated-functional-qualification-and-native-boundary-simplification--2026-12-15) for scope and limitations. These identities are not a live custody attestation, independent backup, installable release or authority.
 
+
+## Accepted original U0012 qualified successor and recovery milestones (2026-12-26)
+
+| Accepted NONPRODUCTION fixture-only source identity | SHA-256 |
+| --- | --- |
+| Consolidated semi-automated operating preparation closure | `9fb984e7c019977e7ff932d98e1e30bac2779dc7012ea75daaf9902379b7b8bd` |
+
+The listed identity refers to fixture-only preparation, not an ACTUAL scientific launcher. Subsequent accepted native role/runtime/reader and signed-fixture qualification, both inert installation and readback milestones, completed binding publication and post-invocation metadata recovery are navigable through [technical report section 14](../reports/direct_responses_provider_transition_and_qualification.md#14-original-u0012-qualified-successor-publication-and-scientific-recovery--2026-12-26). Exact operative successor/phase/runtime, installed tree, authority, capture, archive, receipt and private custody references remain in existing Owner-private records. The original Source78 revision, protected-resource and scientific-state boundaries remain unchanged. The occupied capture and published records remain preserved; the unused supplemental admission is distinct from closed invocation authorization. The source-only targeted correction is not an accepted installable release, scientific registry entry, live custody attestation, backup guarantee or authority.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
