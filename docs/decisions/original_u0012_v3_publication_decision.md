@@ -1,0 +1,9 @@
+# Original U0012 V3 applicability and publication decision
+
+The Owner accepted the V3 installation and independent readback, expressly adopted the event-bound Gate 0C and distinct supplemental scientific authority decisions, and separately authorized one binding publication. The Owner accepted closure after the independent 21-record readback. The publication grant is spent.
+
+The decision retains original Batch0004 PRIMARY S05 U0012, positions 1776–1800, Attempt13, ordinal 1 and the same unused supplemental admission. It preserves the scientific profile, P4, custody, data-handling terms and accepted residual duplicate-processing and charge risks. The new capture and publication namespace create no new scientific allocation. No prior consumed authority transfers.
+
+Exercising the prospective authority requires current account and native checks and distinct fresh Owner permission covering the temporary credential and exact invocation. One submission, zero retries, restricted independent acceptance and fresh readback remain applicable. This record grants no execution authority. See [technical evidence](../reports/direct_responses_provider_transition_and_qualification.md#15-original-u0012-v3-installation-and-publication) and [Project Context](../../PROJECT_CONTEXT.md).
+
+Following independent material review, the Owner accepted the exact V3 final readiness procedure and issued conditional credential and invocation decisions. The Owner subsequently deferred both operations until documentation closure and a separate context transition. Neither operation is currently authorized; the accepted readiness assessment and prospective supplemental authority remain preserved, subject to applicable current checks and separate fresh execution permission. No scientific acceptance, new attempt or U0013 progression is established by this milestone.

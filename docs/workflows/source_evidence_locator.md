@@ -236,6 +236,16 @@ The accepted functional evidence includes the joined invented-input/SDK-mock/acc
 
 The listed identity refers to fixture-only preparation, not an ACTUAL scientific launcher. Subsequent accepted native role/runtime/reader and signed-fixture qualification, both inert installation and readback milestones, completed binding publication and post-invocation metadata recovery are navigable through [technical report section 14](../reports/direct_responses_provider_transition_and_qualification.md#14-original-u0012-qualified-successor-publication-and-scientific-recovery--2026-12-26). Exact operative successor/phase/runtime, installed tree, authority, capture, archive, receipt and private custody references remain in existing Owner-private records. The original Source78 revision, protected-resource and scientific-state boundaries remain unchanged. The occupied capture and published records remain preserved; the unused supplemental admission is distinct from closed invocation authorization. The source-only targeted correction is not an accepted installable release, scientific registry entry, live custody attestation, backup guarantee or authority.
 
+## Original U0012 V3 engineering references
+
+| Nonprotected derivative identity | SHA-256 |
+| --- | --- |
+| Targeted source-only engineering archive | `fe9404b24230ceabddb4e5ca083f9b5787c05ea8379c6be38232fcb34244514f` |
+| V3 release | `37166ac9191b4060f86d0465564cc4bf7a2967564e05ca71fd5cc8632a60dde5` |
+| V3 installed inventory | `55c0d51683686bdb50966eebff800350e686d4373d9c1b04ec0c2d926cbdef14` |
+
+See [technical scope and limitations](../reports/direct_responses_provider_transition_and_qualification.md#15-original-u0012-v3-installation-and-publication). Private artifacts and custody records remain with the Owner. These references grant no access.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
