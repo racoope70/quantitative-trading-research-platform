@@ -246,6 +246,15 @@ The listed identity refers to fixture-only preparation, not an ACTUAL scientific
 
 See [technical scope and limitations](../reports/direct_responses_provider_transition_and_qualification.md#15-original-u0012-v3-installation-and-publication). Private artifacts and custody records remain with the Owner. These references grant no access.
 
+## Original U0012 V3 diagnostic and FD9 recovery references (2026-12-28)
+
+| Reported NONPRODUCTION source-only derivative | SHA-256 |
+| --- | --- |
+| FD9 Darwin caller-UID correction, `actual_roles.py` | `9c110142056fc12c8e0418263c765bcbbff95a2c4aa33b38994f65938b32517f` |
+| Corresponding NONAPPLIED source patch | `eaec27db06148bec20d3040d71222adcabf0c17cf28ecd273c2ff59ed5791d81` |
+
+These identities refer only to the bounded engineering correction and do not identify the currently installed source, a reconciled release or an adopted operating change. See [technical report section 16](../reports/direct_responses_provider_transition_and_qualification.md#16-original-u0012-v3-invocation-stop-and-diagnostic-recovery--2026-12-28) for the distinction between the unknown earlier invocation failure, reporting adoption/readback, actual later negative probe and explicitly modeled reconciliation cases. Prior engineering qualification is retained within scope. Exact adopted source/image/release/runtime bindings, manifests, raw diagnostics and preservation receipts remain in existing Owner-private evidence custody. No private archive, runtime artifact, host path, protected content or credential is published here; this entry grants no access, invocation, new qualification acceptance, live custody attestation or backup guarantee.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
