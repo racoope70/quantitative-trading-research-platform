@@ -255,6 +255,16 @@ See [technical scope and limitations](../reports/direct_responses_provider_trans
 
 These identities refer only to the bounded engineering correction and do not identify the currently installed source, a reconciled release or an adopted operating change. See [technical report section 16](../reports/direct_responses_provider_transition_and_qualification.md#16-original-u0012-v3-invocation-stop-and-diagnostic-recovery--2026-12-28) for the distinction between the unknown earlier invocation failure, reporting adoption/readback, actual later negative probe and explicitly modeled reconciliation cases. Prior engineering qualification is retained within scope. Exact adopted source/image/release/runtime bindings, manifests, raw diagnostics and preservation receipts remain in existing Owner-private evidence custody. No private archive, runtime artifact, host path, protected content or credential is published here; this entry grants no access, invocation, new qualification acceptance, live custody attestation or backup guarantee.
 
+## Original U0012 final operating recovery references (2026-12-31)
+
+| Private nonprotected engineering evidence reference | Archive SHA-256 | Scope |
+|---|---|---|
+| `QTRP_U0012_V3_FD9_OPERATIVE_CONTINUATION_EVIDENCE.zip` | `7a2a232046148d47bbd2a65e9dc9358722db66f78b18887a1221220f15233937` | Dependent FD9 integration, preserve-first adoption preparation and affected verification; actual adoption/readback are separately accepted Owner-returned results. |
+| `QTRP_U0012_V3_POST_INVOCATION_RECONCILIATION_EVIDENCE.zip` | `ce44fd2d5badd77d35688a34d80508bcf7c5ac12ca73024dfdf7cde1134291d8` | Bounded read-only reconciliation and its access/evidence limits; no initiating predicate, definitive nonconsumption or remote nonreceipt established. |
+| `QTRP_U0012_OWNER_ASSISTED_STRATEGY_EVALUATION_EVIDENCE.zip` | `89750e2a7dbf87c5563b2ceb1aa50d6ef8413928c03aa61fd853a505852897dc` | Source-backed staged-alternative comparison; no implementation or activation. OWNER subsequently accepted the evaluation and declined staged implementation. |
+
+These references identify retained engineering evidence, not published archives, operative invocation authority or current host custody attestations. Later Owner-reported state and provider observations are distinguished from executor observations in [technical report section 17](../reports/direct_responses_provider_transition_and_qualification.md#17-original-u0012-final-operating-recovery-and-strategic-pause--2026-12-31). Historical records above remain applicable within their dated scopes; this entry does not rewrite the earlier source-only FD9 status. Exact operative bindings, raw diagnostics, protected scientific material, credentials, private locations and preservation receipts remain outside the repository. No scientific acceptance, definitive supplemental nonconsumption, remote nonreceipt, custody-index coverage or independent backup is claimed.
+
 ## Accepted milestone boundaries and usage
 
 - `PHASE_A = PASS`; `PHASE_B = PASS`; `FIVE_SOURCE_BASELINE = PASS__ACCEPTED`; `SOURCE_RECOVERY = CLOSED_WITHIN_ACCEPTED_EVIDENCE_SCOPE`.
