@@ -1078,6 +1078,10 @@ See [technical report section 14](../reports/direct_responses_provider_transitio
 
 See [technical report section 16](../reports/direct_responses_provider_transition_and_qualification.md#16-original-u0012-v3-invocation-stop-and-diagnostic-recovery--2026-12-28) for the failed V3 initialization and historical uncertainty, sanitized reporting correction, preserve-first adoption, independent code readback, distinct native negative probe and source-only FD9 reconciliation. The [source locator](source_evidence_locator.md#original-u0012-v3-diagnostic-and-fd9-recovery-references-2026-12-28) distinguishes the nonapplied derivative from installed code. These are operating/engineering milestones, not scientific acceptance, renewed invocation authority or a scientific registry entry. Current lifecycle and authorization state remain in Project Context.
 
+### Original U0012 final operating recovery and strategic pause — 2026-12-31
+
+See [technical report section 17](../reports/direct_responses_provider_transition_and_qualification.md#17-original-u0012-final-operating-recovery-and-strategic-pause--2026-12-31) for completed FD9 operative adoption/readback, capture preservation and transition, exact successor publication/readback, the subsequent scientific STOP_PRESERVE, bounded diagnostic/state/provider evidence limits and the Owner-accepted decision to retain V3 under controlled HOLD rather than implement the staged alternative. The [source locator](source_evidence_locator.md#original-u0012-final-operating-recovery-references-2026-12-31) provides public-safe engineering provenance. Campaign closure remains contingent on documentation publication and local synchronization; no scientific acceptance, renewed permission or progression follows. Current lifecycle and authorization boundaries remain in Project Context; this entry is historical navigation, not a scientific registry entry.
+
 ## 13. Accepted scientific evidence registry
 
 ```text
